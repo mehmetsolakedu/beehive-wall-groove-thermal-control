@@ -1,0 +1,992 @@
+{
+  "rounding_policy": "Decimal.ROUND_HALF_UP single-step rounding directly from full-precision floats.",
+  "plant_model_source": "mod2_greybox_identification.json (2RC-Cascade consensus)",
+  "spatial_controllability_analysis": {
+    "T_amb_ref_c": 23.43,
+    "v_inf_domain": [
+      0.0,
+      1.0
+    ],
+    "domain_and_saturation_conditions": "L - G_min(0) <= T_amb < L < U (non-saturated v_inf in [0, 1])",
+    "dc_gains_c_per_100pct": {
+      "Control": 82.69,
+      "Wall 1": 76.32,
+      "Wall 2": 63.18,
+      "Wall 3": 44.49,
+      "Wall 4 (Run 2-4)": 65.84
+    },
+    "gain_uniformity_ratio_Gmin_over_Gmax": 0.538,
+    "gain_uniformity_ratio_4dec": 0.538,
+    "required_ratio_for_41_5_to_42_5_band": 0.948,
+    "required_ratio_for_40_5_to_41_5_kablau_band": 0.945,
+    "required_ratio_for_40_0_to_42_5_band": 0.869,
+    "required_ratio_for_41_0_to_43_5_band": 0.875,
+    "single_input_simultaneous_band_feasible": false,
+    "equilibrium_when_control_at_42_0c": {
+      "duty_pct": 22.46,
+      "probe_temps_c": {
+        "Control": 42.0,
+        "Wall 1": 40.57,
+        "Wall 2": 37.62,
+        "Wall 3": 33.42,
+        "Wall 4 (Run 2-4)": 38.21
+      }
+    },
+    "equilibrium_if_coolest_probe_forced_to_41_5c": {
+      "duty_pct": 40.62,
+      "probe_temps_c": {
+        "Control": 57.02,
+        "Wall 1": 54.43,
+        "Wall 2": 49.09,
+        "Wall 3": 41.5,
+        "Wall 4 (Run 2-4)": 50.17
+      }
+    },
+    "multi_band_evaluation": {
+      "Controller_setpoint_41_5_42_5": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "description": "Controller ±0.5 °C evaluation band",
+        "actual_Gmin_over_Gmax": 0.538,
+        "required_Gmin_over_Gmax": 0.948,
+        "v_low_pct": 40.62,
+        "v_high_pct": 23.06,
+        "feasible_single_input_v_in_0_1": false,
+        "resulting_Control_if_Wall3_at_L_c": 57.02,
+        "resulting_Wall1_if_Wall3_at_L_c": 54.43
+      },
+      "Kablau2020a_drone_safe_40_5_41_5": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "description": "±0.5 °C around 41.0 °C drone-brood-sparing setpoint (Kablau et al., 2020a)",
+        "actual_Gmin_over_Gmax": 0.538,
+        "required_Gmin_over_Gmax": 0.945,
+        "v_low_pct": 38.37,
+        "v_high_pct": 21.85,
+        "feasible_single_input_v_in_0_1": false,
+        "resulting_Control_if_Wall3_at_L_c": 55.16,
+        "resulting_Wall1_if_Wall3_at_L_c": 52.71
+      },
+      "Broad_hyperthermia_40_0_42_5": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "description": "Broad literature hyperthermia efficacy band",
+        "actual_Gmin_over_Gmax": 0.538,
+        "required_Gmin_over_Gmax": 0.869,
+        "v_low_pct": 37.25,
+        "v_high_pct": 23.06,
+        "feasible_single_input_v_in_0_1": false,
+        "resulting_Control_if_Wall3_at_L_c": 54.23,
+        "resulting_Wall1_if_Wall3_at_L_c": 51.85
+      },
+      "Literature_hyperthermia_40_0_42_0": {
+        "band_c": [
+          40.0,
+          42.0
+        ],
+        "description": "Controlled device 40–42 °C target window",
+        "actual_Gmin_over_Gmax": 0.538,
+        "required_Gmin_over_Gmax": 0.892,
+        "v_low_pct": 37.25,
+        "v_high_pct": 22.46,
+        "feasible_single_input_v_in_0_1": false,
+        "resulting_Control_if_Wall3_at_L_c": 54.23,
+        "resulting_Wall1_if_Wall3_at_L_c": 51.85
+      },
+      "Extended_upper_41_0_43_5": {
+        "band_c": [
+          41.0,
+          43.5
+        ],
+        "description": "Extended 2.5 °C upper-margin trade-off band",
+        "actual_Gmin_over_Gmax": 0.538,
+        "required_Gmin_over_Gmax": 0.875,
+        "v_low_pct": 39.49,
+        "v_high_pct": 24.27,
+        "feasible_single_input_v_in_0_1": false,
+        "resulting_Control_if_Wall3_at_L_c": 56.09,
+        "resulting_Wall1_if_Wall3_at_L_c": 53.57
+      }
+    },
+    "seasonal_apiary_stress_test": {
+      "T_amb_grid_c": [
+        5.0,
+        10.0,
+        15.0,
+        20.0,
+        23.43,
+        30.0,
+        35.0
+      ],
+      "critical_Tamb_feasible_c": {
+        "[41.5, 42.5]": {
+          "T_amb_star_feasible_min_c": 40.34,
+          "T_amb_saturation_limit_L_minus_Gmin_c": -2.99
+        },
+        "[40.5, 41.5]": {
+          "T_amb_star_feasible_min_c": 39.34,
+          "T_amb_saturation_limit_L_minus_Gmin_c": -3.99
+        },
+        "[40.0, 42.5]": {
+          "T_amb_star_feasible_min_c": 37.09,
+          "T_amb_saturation_limit_L_minus_Gmin_c": -4.49
+        },
+        "[41.0, 43.5]": {
+          "T_amb_star_feasible_min_c": 38.09,
+          "T_amb_saturation_limit_L_minus_Gmin_c": -3.49
+        }
+      },
+      "spring_autumn_10_to_15C_ctrl_if_Wall3_41_5C_range_c": [
+        64.26,
+        68.55
+      ],
+      "spring_autumn_10_to_15C_spread_at_ctrl_42C_range_c": [
+        12.47,
+        14.78
+      ],
+      "per_ambient_c": {
+        "5.00C": {
+          "[41.5, 42.5]": {
+            "required_Gmin_over_Gmax": 0.9733,
+            "v_low_pct": 82.04,
+            "v_high_pct": 45.35,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 72.84,
+            "T_Wall3_if_ctrl_42_c": 24.91,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 17.09
+          },
+          "[40.5, 41.5]": {
+            "required_Gmin_over_Gmax": 0.9726,
+            "v_low_pct": 79.8,
+            "v_high_pct": 44.14,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 70.99,
+            "T_Wall3_if_ctrl_42_c": 24.91,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 17.09
+          },
+          "[40.0, 42.5]": {
+            "required_Gmin_over_Gmax": 0.9333,
+            "v_low_pct": 78.67,
+            "v_high_pct": 45.35,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 70.06,
+            "T_Wall3_if_ctrl_42_c": 24.91,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 17.09
+          },
+          "[41.0, 43.5]": {
+            "required_Gmin_over_Gmax": 0.9351,
+            "v_low_pct": 80.92,
+            "v_high_pct": 46.56,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 71.91,
+            "T_Wall3_if_ctrl_42_c": 24.91,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 17.09
+          }
+        },
+        "10.00C": {
+          "[41.5, 42.5]": {
+            "required_Gmin_over_Gmax": 0.9692,
+            "v_low_pct": 70.81,
+            "v_high_pct": 39.3,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 68.55,
+            "T_Wall3_if_ctrl_42_c": 27.22,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 14.78
+          },
+          "[40.5, 41.5]": {
+            "required_Gmin_over_Gmax": 0.9683,
+            "v_low_pct": 68.56,
+            "v_high_pct": 38.09,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 66.69,
+            "T_Wall3_if_ctrl_42_c": 27.22,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 14.78
+          },
+          "[40.0, 42.5]": {
+            "required_Gmin_over_Gmax": 0.9231,
+            "v_low_pct": 67.43,
+            "v_high_pct": 39.3,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 65.76,
+            "T_Wall3_if_ctrl_42_c": 27.22,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 14.78
+          },
+          "[41.0, 43.5]": {
+            "required_Gmin_over_Gmax": 0.9254,
+            "v_low_pct": 69.68,
+            "v_high_pct": 40.51,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 67.62,
+            "T_Wall3_if_ctrl_42_c": 27.22,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 14.78
+          }
+        },
+        "15.00C": {
+          "[41.5, 42.5]": {
+            "required_Gmin_over_Gmax": 0.9636,
+            "v_low_pct": 59.57,
+            "v_high_pct": 33.26,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 64.26,
+            "T_Wall3_if_ctrl_42_c": 29.53,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 12.47
+          },
+          "[40.5, 41.5]": {
+            "required_Gmin_over_Gmax": 0.9623,
+            "v_low_pct": 57.32,
+            "v_high_pct": 32.05,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 62.4,
+            "T_Wall3_if_ctrl_42_c": 29.53,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 12.47
+          },
+          "[40.0, 42.5]": {
+            "required_Gmin_over_Gmax": 0.9091,
+            "v_low_pct": 56.19,
+            "v_high_pct": 33.26,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 61.47,
+            "T_Wall3_if_ctrl_42_c": 29.53,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 12.47
+          },
+          "[41.0, 43.5]": {
+            "required_Gmin_over_Gmax": 0.9123,
+            "v_low_pct": 58.44,
+            "v_high_pct": 34.47,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 63.33,
+            "T_Wall3_if_ctrl_42_c": 29.53,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 12.47
+          }
+        },
+        "20.00C": {
+          "[41.5, 42.5]": {
+            "required_Gmin_over_Gmax": 0.9556,
+            "v_low_pct": 48.33,
+            "v_high_pct": 27.21,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 59.96,
+            "T_Wall3_if_ctrl_42_c": 31.84,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 10.16
+          },
+          "[40.5, 41.5]": {
+            "required_Gmin_over_Gmax": 0.9535,
+            "v_low_pct": 46.08,
+            "v_high_pct": 26.0,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 58.1,
+            "T_Wall3_if_ctrl_42_c": 31.84,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 10.16
+          },
+          "[40.0, 42.5]": {
+            "required_Gmin_over_Gmax": 0.8889,
+            "v_low_pct": 44.96,
+            "v_high_pct": 27.21,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 57.17,
+            "T_Wall3_if_ctrl_42_c": 31.84,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 10.16
+          },
+          "[41.0, 43.5]": {
+            "required_Gmin_over_Gmax": 0.8936,
+            "v_low_pct": 47.2,
+            "v_high_pct": 28.42,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 59.03,
+            "T_Wall3_if_ctrl_42_c": 31.84,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 10.16
+          }
+        },
+        "23.43C": {
+          "[41.5, 42.5]": {
+            "required_Gmin_over_Gmax": 0.9476,
+            "v_low_pct": 40.62,
+            "v_high_pct": 23.06,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 57.02,
+            "T_Wall3_if_ctrl_42_c": 33.42,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 8.58
+          },
+          "[40.5, 41.5]": {
+            "required_Gmin_over_Gmax": 0.9447,
+            "v_low_pct": 38.37,
+            "v_high_pct": 21.85,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 55.16,
+            "T_Wall3_if_ctrl_42_c": 33.42,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 8.58
+          },
+          "[40.0, 42.5]": {
+            "required_Gmin_over_Gmax": 0.8689,
+            "v_low_pct": 37.25,
+            "v_high_pct": 23.06,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 54.23,
+            "T_Wall3_if_ctrl_42_c": 33.42,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 8.58
+          },
+          "[41.0, 43.5]": {
+            "required_Gmin_over_Gmax": 0.8754,
+            "v_low_pct": 39.49,
+            "v_high_pct": 24.27,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 56.09,
+            "T_Wall3_if_ctrl_42_c": 33.42,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 8.58
+          }
+        },
+        "30.00C": {
+          "[41.5, 42.5]": {
+            "required_Gmin_over_Gmax": 0.92,
+            "v_low_pct": 25.85,
+            "v_high_pct": 15.12,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 51.38,
+            "T_Wall3_if_ctrl_42_c": 36.46,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 5.54
+          },
+          "[40.5, 41.5]": {
+            "required_Gmin_over_Gmax": 0.913,
+            "v_low_pct": 23.6,
+            "v_high_pct": 13.91,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 49.52,
+            "T_Wall3_if_ctrl_42_c": 36.46,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 5.54
+          },
+          "[40.0, 42.5]": {
+            "required_Gmin_over_Gmax": 0.8,
+            "v_low_pct": 22.48,
+            "v_high_pct": 15.12,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 48.59,
+            "T_Wall3_if_ctrl_42_c": 36.46,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 5.54
+          },
+          "[41.0, 43.5]": {
+            "required_Gmin_over_Gmax": 0.8148,
+            "v_low_pct": 24.73,
+            "v_high_pct": 16.33,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 50.45,
+            "T_Wall3_if_ctrl_42_c": 36.46,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 5.54
+          }
+        },
+        "35.00C": {
+          "[41.5, 42.5]": {
+            "required_Gmin_over_Gmax": 0.8667,
+            "v_low_pct": 14.61,
+            "v_high_pct": 9.07,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 47.08,
+            "T_Wall3_if_ctrl_42_c": 38.77,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 3.23
+          },
+          "[40.5, 41.5]": {
+            "required_Gmin_over_Gmax": 0.8462,
+            "v_low_pct": 12.36,
+            "v_high_pct": 7.86,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 45.22,
+            "T_Wall3_if_ctrl_42_c": 38.77,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 3.23
+          },
+          "[40.0, 42.5]": {
+            "required_Gmin_over_Gmax": 0.6667,
+            "v_low_pct": 11.24,
+            "v_high_pct": 9.07,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 44.29,
+            "T_Wall3_if_ctrl_42_c": 38.77,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 3.23
+          },
+          "[41.0, 43.5]": {
+            "required_Gmin_over_Gmax": 0.7059,
+            "v_low_pct": 13.49,
+            "v_high_pct": 10.28,
+            "feasible": false,
+            "T_ctrl_if_Wall3_at_L_c": 46.15,
+            "T_Wall3_if_ctrl_42_c": 38.77,
+            "ctrl_minus_Wall3_spread_at_ctrl_42_c": 3.23
+          }
+        }
+      }
+    },
+    "heterogeneous_initial_baselines_summary": {
+      "v_low_41_5_range_pct": [
+        40.19,
+        42.71
+      ],
+      "v_high_42_5_range_pct": [
+        20.72,
+        23.67
+      ],
+      "ctrl_temp_if_wall3_at_41_5_range_c": [
+        57.82,
+        58.6
+      ],
+      "worst_case_pm05c_41_5_42_5_min_v_low_pct": 39.07,
+      "worst_case_pm05c_41_5_42_5_max_v_high_pct": 24.27,
+      "worst_case_pm05c_41_0_43_5_min_v_low_pct": 37.94,
+      "worst_case_pm05c_41_0_43_5_max_v_high_pct": 25.48,
+      "per_run": {
+        "Run-1": {
+          "T_j0_c": [
+            23.81,
+            23.37,
+            23.37,
+            23.12,
+            23.5
+          ],
+          "T_j0_spread_c": 0.69,
+          "v_low_41_5_pct": 41.31,
+          "v_high_42_5_pct": 22.6,
+          "feasible_heterogeneous_41_5_42_5": false,
+          "ctrl_if_wall3_forced_to_41_5_c": 57.97,
+          "ctrl_if_wall3_forced_to_40_5_kablau_c": 56.12,
+          "favorable_pm05c_cal_bounds_41_5_42_5_pct": {
+            "v_low_pct": 40.19,
+            "v_high_pct": 23.21,
+            "feasible": false
+          },
+          "favorable_pm05c_cal_bounds_41_0_43_5_pct": {
+            "v_low_pct": 39.07,
+            "v_high_pct": 24.42,
+            "feasible": false
+          }
+        },
+        "Run-2": {
+          "T_j0_c": [
+            25.37,
+            25.18,
+            24.5,
+            23.62,
+            25.56
+          ],
+          "T_j0_spread_c": 1.94,
+          "v_low_41_5_pct": 40.19,
+          "v_high_42_5_pct": 20.72,
+          "feasible_heterogeneous_41_5_42_5": false,
+          "ctrl_if_wall3_forced_to_41_5_c": 58.6,
+          "ctrl_if_wall3_forced_to_40_5_kablau_c": 56.75,
+          "favorable_pm05c_cal_bounds_41_5_42_5_pct": {
+            "v_low_pct": 39.07,
+            "v_high_pct": 21.32,
+            "feasible": false
+          },
+          "favorable_pm05c_cal_bounds_41_0_43_5_pct": {
+            "v_low_pct": 37.94,
+            "v_high_pct": 22.53,
+            "feasible": false
+          }
+        },
+        "Run-3": {
+          "T_j0_c": [
+            23.43,
+            23.06,
+            23.18,
+            23.0,
+            23.62
+          ],
+          "T_j0_spread_c": 0.62,
+          "v_low_41_5_pct": 41.58,
+          "v_high_42_5_pct": 23.06,
+          "feasible_heterogeneous_41_5_42_5": false,
+          "ctrl_if_wall3_forced_to_41_5_c": 57.82,
+          "ctrl_if_wall3_forced_to_40_5_kablau_c": 55.96,
+          "favorable_pm05c_cal_bounds_41_5_42_5_pct": {
+            "v_low_pct": 40.46,
+            "v_high_pct": 23.67,
+            "feasible": false
+          },
+          "favorable_pm05c_cal_bounds_41_0_43_5_pct": {
+            "v_low_pct": 39.34,
+            "v_high_pct": 24.88,
+            "feasible": false
+          }
+        },
+        "Run-4": {
+          "T_j0_c": [
+            22.93,
+            22.56,
+            22.68,
+            22.5,
+            23.18
+          ],
+          "T_j0_spread_c": 0.68,
+          "v_low_41_5_pct": 42.71,
+          "v_high_42_5_pct": 23.67,
+          "feasible_heterogeneous_41_5_42_5": false,
+          "ctrl_if_wall3_forced_to_41_5_c": 58.25,
+          "ctrl_if_wall3_forced_to_40_5_kablau_c": 56.39,
+          "favorable_pm05c_cal_bounds_41_5_42_5_pct": {
+            "v_low_pct": 41.58,
+            "v_high_pct": 24.27,
+            "feasible": false
+          },
+          "favorable_pm05c_cal_bounds_41_0_43_5_pct": {
+            "v_low_pct": 40.46,
+            "v_high_pct": 25.48,
+            "feasible": false
+          }
+        }
+      }
+    }
+  },
+  "empirical_enclosure_conductance_audit": {
+    "mains_power_envelope_W": [
+      252.9,
+      417.6
+    ],
+    "late_hold_P_act_300W_range_W": [
+      63.68,
+      68.4
+    ],
+    "late_hold_P_act_328W_220Vref_range_W": [
+      69.6,
+      74.75
+    ],
+    "K_ctrl_run_specific_300W_range_W_per_K": [
+      3.47,
+      3.91
+    ],
+    "K_ctrl_equilibrated_runs134_300W_range_W_per_K": [
+      3.47,
+      3.59
+    ],
+    "K_ctrl_asymptotic_u_actual_300W_W_per_K": 3.54,
+    "K_bulk5_clean_runs34_300W_range_W_per_K": [
+      4.39,
+      4.51
+    ],
+    "K_bulk5_clean_runs34_grid_envelope_W_per_K": [
+      3.7,
+      6.27
+    ],
+    "K_bulk4_equilibrated_runs134_300W_range_W_per_K": [
+      4.37,
+      4.49
+    ],
+    "K_bulk5_run_specific_300W_range_W_per_K": [
+      4.39,
+      4.97
+    ],
+    "K_bulk5_asymptotic_u_actual_300W_W_per_K": 4.42,
+    "K_ctrl_equilibrated_runs134_grid_envelope_W_per_K": [
+      2.93,
+      4.99
+    ],
+    "K_ctrl_grid_envelope_W_per_K": [
+      2.93,
+      5.44
+    ],
+    "K_bulk5_grid_envelope_W_per_K": [
+      3.7,
+      6.91
+    ],
+    "K_ctrl_asymptotic_grid_envelope_W_per_K": [
+      2.99,
+      4.93
+    ],
+    "K_bulk5_asymptotic_grid_envelope_W_per_K": [
+      3.73,
+      6.16
+    ],
+    "wall_equilibration_cold_equilibrated_runs134_pct_range": [
+      80.2,
+      82.8
+    ],
+    "wall_equilibration_at_105_120min_pct_range": [
+      79.4,
+      82.8
+    ],
+    "wall_equilibration_zero_init_all4_pct_range": [
+      78.1,
+      82.8
+    ],
+    "mitchell_2019_benchmark": {
+      "modeled_single_box_no_shallows_W_per_K": 2.5,
+      "physical_interpretation": "Cold-equilibrated bulk-mean conductance with consistent Wall 4 seating (Run 3-Run 4: 4.39-4.51 W/K nominal; 3.70-6.27 W/K across the 252.9-417.6 W physical mains envelope, closely matching the 4.42 W/K asymptotic u_actual estimate; full 4-run span 4.39-4.97 W/K nominal or 3.70-6.91 W/K physical including Run 1 Wall-4 seating and Run 2 pre-warming) exceeds Mitchell (2019)'s modeled 2.5 W/K single-box (no-shallows) conductance due to ventilated polymer floor infiltration, unsealed lid joints, recessed perimeter-wall heat generation closer to the exterior face, and incomplete 80.2-82.8% cold-equilibrated wall equilibration at 120 min (79.4% in pre-warmed Run 2)."
+    },
+    "per_run": {
+      "Run-1": {
+        "prewarmed_start": false,
+        "u_cmd_late_pct": 22.48,
+        "u_act_late_pct": 21.23,
+        "P_act_300W_W": 63.68,
+        "P_act_328W_220Vref_W": 69.6,
+        "dT_ctrl_K": 18.2,
+        "dT_bulk5_K": 13.15,
+        "dT_bulk4_K": 14.53,
+        "K_ctrl_nominal_300W_W_per_K": 3.5,
+        "K_bulk5_nominal_300W_W_per_K": 4.84,
+        "K_bulk4_nominal_300W_W_per_K": 4.38,
+        "bulk5_vs_ctrl_pct_increase": 38.4,
+        "K_ctrl_grid_envelope_W_per_K": [
+          2.95,
+          4.87
+        ],
+        "K_bulk5_grid_envelope_W_per_K": [
+          4.08,
+          6.74
+        ],
+        "wall_equilibration_x2_over_x1_pct": 80.4,
+        "wall_equilibration_x2_over_x1_t0_init_pct": 80.4,
+        "late15min_drift_c_per_h": [
+          0.36,
+          0.488,
+          0.488,
+          0.666,
+          0.882
+        ]
+      },
+      "Run-2": {
+        "prewarmed_start": true,
+        "u_cmd_late_pct": 22.55,
+        "u_act_late_pct": 21.66,
+        "P_act_300W_W": 64.98,
+        "P_act_328W_220Vref_W": 71.02,
+        "dT_ctrl_K": 16.64,
+        "dT_bulk5_K": 13.08,
+        "dT_bulk4_K": 13.22,
+        "K_ctrl_nominal_300W_W_per_K": 3.91,
+        "K_bulk5_nominal_300W_W_per_K": 4.97,
+        "K_bulk4_nominal_300W_W_per_K": 4.92,
+        "bulk5_vs_ctrl_pct_increase": 27.2,
+        "K_ctrl_grid_envelope_W_per_K": [
+          3.29,
+          5.44
+        ],
+        "K_bulk5_grid_envelope_W_per_K": [
+          4.19,
+          6.91
+        ],
+        "wall_equilibration_x2_over_x1_pct": 78.1,
+        "wall_equilibration_x2_over_x1_t0_init_pct": 79.4,
+        "late15min_drift_c_per_h": [
+          0.521,
+          0.539,
+          0.543,
+          0.669,
+          0.659
+        ]
+      },
+      "Run-3": {
+        "prewarmed_start": false,
+        "u_cmd_late_pct": 22.78,
+        "u_act_late_pct": 21.51,
+        "P_act_300W_W": 64.52,
+        "P_act_328W_220Vref_W": 70.52,
+        "dT_ctrl_K": 18.59,
+        "dT_bulk5_K": 14.71,
+        "dT_bulk4_K": 14.76,
+        "K_ctrl_nominal_300W_W_per_K": 3.47,
+        "K_bulk5_nominal_300W_W_per_K": 4.39,
+        "K_bulk4_nominal_300W_W_per_K": 4.37,
+        "bulk5_vs_ctrl_pct_increase": 26.4,
+        "K_ctrl_grid_envelope_W_per_K": [
+          2.93,
+          4.83
+        ],
+        "K_bulk5_grid_envelope_W_per_K": [
+          3.7,
+          6.11
+        ],
+        "wall_equilibration_x2_over_x1_pct": 82.8,
+        "wall_equilibration_x2_over_x1_t0_init_pct": 82.8,
+        "late15min_drift_c_per_h": [
+          0.323,
+          0.244,
+          0.338,
+          0.384,
+          0.433
+        ]
+      },
+      "Run-4": {
+        "prewarmed_start": false,
+        "u_cmd_late_pct": 23.71,
+        "u_act_late_pct": 22.8,
+        "P_act_300W_W": 68.4,
+        "P_act_328W_220Vref_W": 74.75,
+        "dT_ctrl_K": 19.07,
+        "dT_bulk5_K": 15.18,
+        "dT_bulk4_K": 15.24,
+        "K_ctrl_nominal_300W_W_per_K": 3.59,
+        "K_bulk5_nominal_300W_W_per_K": 4.51,
+        "K_bulk4_nominal_300W_W_per_K": 4.49,
+        "bulk5_vs_ctrl_pct_increase": 25.6,
+        "K_ctrl_grid_envelope_W_per_K": [
+          3.02,
+          4.99
+        ],
+        "K_bulk5_grid_envelope_W_per_K": [
+          3.8,
+          6.27
+        ],
+        "wall_equilibration_x2_over_x1_pct": 80.2,
+        "wall_equilibration_x2_over_x1_t0_init_pct": 80.2,
+        "late15min_drift_c_per_h": [
+          0.941,
+          0.901,
+          0.695,
+          0.616,
+          0.952
+        ]
+      }
+    }
+  },
+  "occupied_colony_and_psychrometric_scaling": {
+    "C_empty_air_kJ_per_K": 0.0531,
+    "C_wood_shell_kJ_per_K": 9.26,
+    "wood_shell_material_assumptions": {
+      "species_condition": "Kiln-dried Scots pine (Pinus sylvestris, ~12% moisture content), four grooved lateral walls",
+      "volume_L": 11.57,
+      "density_kg_per_m3": 500.0,
+      "mass_kg": 5.785,
+      "cp_kJ_per_kgK": 1.6
+    },
+    "occupied_colony_component_budget": {
+      "wooden_frames_10x": {
+        "mass_kg_range": [
+          2.0,
+          2.0
+        ],
+        "cp_kJ_per_kgK": 2.0,
+        "C_kJ_per_K_range": [
+          4.0,
+          4.0
+        ]
+      },
+      "drawn_comb_wax": {
+        "mass_kg_range": [
+          1.3,
+          1.3
+        ],
+        "cp_kJ_per_kgK": 2.5,
+        "C_kJ_per_K_range": [
+          3.25,
+          3.25
+        ]
+      },
+      "stored_honey": {
+        "mass_kg_range": [
+          8.0,
+          20.0
+        ],
+        "cp_kJ_per_kgK": 2.5,
+        "C_kJ_per_K_range": [
+          20.0,
+          50.0
+        ]
+      },
+      "capped_and_open_brood": {
+        "mass_kg_range": [
+          1.5,
+          3.0
+        ],
+        "cp_kJ_per_kgK": 3.6,
+        "C_kJ_per_K_range": [
+          5.4,
+          10.8
+        ]
+      },
+      "adult_bees": {
+        "mass_kg_range": [
+          2.0,
+          4.0
+        ],
+        "cp_kJ_per_kgK": 3.4,
+        "C_kJ_per_K_range": [
+          6.8,
+          13.6
+        ]
+      }
+    },
+    "C_occupied_colony_range_kJ_per_K": [
+      39.45,
+      81.65
+    ],
+    "ratio_occupied_to_empty_air_range": [
+      743.0,
+      1538.0
+    ],
+    "ratio_occupied_to_wood_walls_range": [
+      4.3,
+      8.8
+    ],
+    "sensible_ramp_load_34_5_to_42_0C_wh_range": [
+      82.2,
+      170.1
+    ],
+    "wood_shell_sensible_load_34_5_to_42_0C_wh": 19.3,
+    "sensible_ramp_load_with_wood_walls_wh_range": [
+      101.5,
+      189.4
+    ],
+    "cp_distinction_note": "Kiln-dried Scots pine enclosure walls use c_p = 1.60 kJ kg^-1 K^-1 (~12% moisture), whereas wooden hive frames use c_p = 2.0 kJ kg^-1 K^-1 to reflect higher in-hive equilibrium moisture content and absorbed wax/propolis residue.",
+    "h_fg_42C_kJ_per_kg": 2402.0,
+    "evaporative_water_vapor_mitchell2019_mg_per_s_range": [
+      10.0,
+      50.0
+    ],
+    "evaporative_water_vapor_mitchell2019_g_per_h_range": [
+      36.0,
+      180.0
+    ],
+    "evaporative_latent_sink_mitchell2019_w_range": [
+      24.0,
+      120.1
+    ],
+    "harrison2026_50C_heat_challenge_buffering_pct": {
+      "passive_honey_wax_pct": 76.0,
+      "passive_bees_pct": 14.0,
+      "passive_total_pct": 90.0,
+      "metabolic_suppression_pct": 7.0,
+      "evaporative_cooling_pct": 3.0,
+      "evaporative_water_loss_increase_pct": 29.0
+    },
+    "low_line_207V_occupied_ramp_budget": {
+      "power_reference_frame": "220 V-rated cable operated on a 230 V grid (327.9 W at 230 V nominal; 252.9 W at 207 V, +5% R)",
+      "bounding_assumptions": "Applies peak steady 42.0 C shell loss (69.6-74.8 W on the 327.9 W basis) throughout the 34.5 -> 42.0 C ramp; primary times cover occupied colony contents (39.5-81.7 kJ K^-1; 82.2-170.1 Wh); sensitivity adds +19.3 Wh for warming the 9.26 kJ K^-1 pine enclosure walls.",
+      "low_line_207V_power_220Vref_W": 252.9,
+      "empirical_shell_loss_300W_nominal_range_W": [
+        63.68,
+        68.4
+      ],
+      "empirical_shell_loss_328W_220Vref_range_W": [
+        69.6,
+        74.75
+      ],
+      "net_power_207V_before_evap_W_range": [
+        178.2,
+        183.3
+      ],
+      "min_adiabatic_ramp_time_207V_min_range": [
+        26.9,
+        57.3
+      ],
+      "net_power_207V_under_max_evap_120_1W_range": [
+        58.1,
+        63.2
+      ],
+      "ramp_time_207V_under_max_evap_min_range": [
+        78.0,
+        175.7
+      ],
+      "ramp_time_207V_with_wood_walls_min_range": [
+        33.2,
+        63.8
+      ],
+      "ramp_time_207V_with_wood_walls_under_max_evap_min_range": [
+        96.3,
+        195.6
+      ]
+    },
+    "occupied_brood_nest_34_5C_to_42C_psychrometrics": {
+      "baseline_temp_c": 34.5,
+      "baseline_RH_range_pct": [
+        50,
+        70
+      ],
+      "RH_at_42C_range_pct": [
+        33.4,
+        46.7
+      ],
+      "VPD_at_42C_range_kPa": [
+        4.37,
+        5.46
+      ],
+      "per_RHin": {
+        "RHin_50pct": {
+          "pv_kPa": 2.734,
+          "RH_at_42C_pct": 33.4,
+          "VPD_at_42C_kPa": 5.46
+        },
+        "RHin_60pct": {
+          "pv_kPa": 3.281,
+          "RH_at_42C_pct": 40.0,
+          "VPD_at_42C_kPa": 4.92
+        },
+        "RHin_70pct": {
+          "pv_kPa": 3.828,
+          "RH_at_42C_pct": 46.7,
+          "VPD_at_42C_kPa": 4.37
+        }
+      },
+      "mitchell_4_3kPa_reference": {
+        "pv_kPa": 4.3,
+        "RH_at_34_5C_pct": 78.6,
+        "RH_at_42C_pct": 52.4,
+        "VPD_at_42C_kPa": 3.9
+      }
+    },
+    "unhumidified_42C_RH_range_pct": [
+      13.4,
+      23.7
+    ],
+    "unhumidified_42C_VPD_range_kPa": [
+      6.26,
+      7.1
+    ],
+    "psychrometric_grid": {
+      "Tamb_22.62C": {
+        "RHin_40pct": {
+          "pv_kPa": 1.098,
+          "RH_at_42C_pct": 13.4,
+          "VPD_at_42C_kPa": 7.1
+        },
+        "RHin_50pct": {
+          "pv_kPa": 1.373,
+          "RH_at_42C_pct": 16.7,
+          "VPD_at_42C_kPa": 6.83
+        },
+        "RHin_60pct": {
+          "pv_kPa": 1.647,
+          "RH_at_42C_pct": 20.1,
+          "VPD_at_42C_kPa": 6.55
+        }
+      },
+      "Tamb_23.43C": {
+        "RHin_40pct": {
+          "pv_kPa": 1.153,
+          "RH_at_42C_pct": 14.1,
+          "VPD_at_42C_kPa": 7.05
+        },
+        "RHin_50pct": {
+          "pv_kPa": 1.442,
+          "RH_at_42C_pct": 17.6,
+          "VPD_at_42C_kPa": 6.76
+        },
+        "RHin_60pct": {
+          "pv_kPa": 1.73,
+          "RH_at_42C_pct": 21.1,
+          "VPD_at_42C_kPa": 6.47
+        }
+      },
+      "Tamb_25.37C": {
+        "RHin_40pct": {
+          "pv_kPa": 1.295,
+          "RH_at_42C_pct": 15.8,
+          "VPD_at_42C_kPa": 6.9
+        },
+        "RHin_50pct": {
+          "pv_kPa": 1.619,
+          "RH_at_42C_pct": 19.7,
+          "VPD_at_42C_kPa": 6.58
+        },
+        "RHin_60pct": {
+          "pv_kPa": 1.943,
+          "RH_at_42C_pct": 23.7,
+          "VPD_at_42C_kPa": 6.26
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+Run ID,Control Law,Stage,Records,Init. T₁ (°C),Ramp to Target (min),Holding (min),Total Span (min)
+BB-050,On–off (±0.50 °C),SSR,"6,440",22.62,9.07,120.16,197.91
+BB-025,On–off (±0.25 °C),SSR,"13,554",25.18,7.90,120.20,416.69
+Run 1,Cond. PI (42.0 °C),SSR,"7,842",23.81,9.94,120.22,241.53
+Run 2,Cond. PI (42.0 °C),Triac,"8,186",25.37,8.01,120.19,251.99
+Run 3,Cond. PI (42.0 °C),Triac,"8,093",23.43,10.69,120.28,249.37
+Run 4,Cond. PI (42.0 °C),SSR,"7,828",22.93,10.14,120.21,241.04

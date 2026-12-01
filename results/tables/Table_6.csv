@@ -1,0 +1,15 @@
+Validation Benchmark / Probe,1RC Single-Node Model,2RC-Cascade Grey-Box Model,Out-of-Sample Effect / Physical Role
+Shared Enclosure Time Constants,τ = 36.79 min,"τ₁ = 27.46 min, τ₂ = 76.17 min",Fast coupled groove/inner-wall/plume vs. slow 25 mm pine storage
+Control (Suspended Cavity Probe) Gains,G₁ = 81.00 °C,"c₁,₁ = 68.62, c₁,₂ = 14.07 (G₁ = 82.69 °C)",73.4% fast / 26.6% slow step mode (α₁ = 0.830)
+Wall 1 (Upper Wall) Gains,G₂ = 75.15 °C,"c₂,₁ = 64.47, c₂,₂ = 11.84 (G₂ = 76.32 °C)",75.7% fast / 24.3% slow step mode (α₂ = 0.845)
+Wall 2 (Mid-High Wall) Gains,G₃ = 59.79 °C,"c₃,₁ = 46.53, c₃,₂ = 16.65 (G₃ = 63.18 °C)",58.8% fast / 41.2% slow step mode (α₃ = 0.736)
+Wall 3 (Mid-Low Wall) Gains,G₄ = 39.47 °C,"c₄,₁ = 25.41, c₄,₂ = 19.08 (G₄ = 44.49 °C)",32.9% fast / 67.1% slow step mode (α₄ = 0.571)
+"Wall 4 (Lower, Run 2–Run 4) Gains",G₅ = 61.19 °C,"c₅,₁ = 45.49, c₅,₂ = 20.35 (G₅ = 65.84 °C)",51.7% fast / 48.3% slow step mode (α₅ = 0.691)
+LORO-CV Open-Loop RMSE: Run 1,0.911 °C,0.732 °C,−19.6% 4 h open-loop error
+LORO-CV Open-Loop RMSE: Run 2 (zero / cold-mean init),1.305 / 1.055 °C,1.257 / 0.751 °C,−3.6% zero init; −28.9% cold-mean init
+LORO-CV Open-Loop RMSE: Run 3,0.987 °C,0.807 °C,−18.2% 4 h open-loop error
+LORO-CV Open-Loop RMSE: Run 4,1.507 °C,1.306 °C,−13.3% 4 h open-loop error
+Blind Out-of-Regime: BB-050 (197.9 min),1.480 °C,1.310 °C,−11.5% on binary SSR switching
+"Blind Out-of-Regime: BB-025 (416.7 min, zero initial state)",1.397 °C,1.574 °C,+12.7% (omits residual pre-warming from BB-050)
+"Blind Out-of-Regime: BB-025 (416.7 min, BB-050 state propagated)",1.397 °C (zero-state) / 1.609 °C (prop.),1.246 °C,"−10.8% vs. zero-state 1RC; −22.5% vs. prop. 1RC (x₁(0) = 0.0035, x₂(0) = 0.0702)"
+Run 3 Out-of-Sample LORO Hysteresis Loop (Control = 38.00 °C),0.00 °C (algebraic line),2.64 °C (28.55 vs. 31.19 °C),65.3% of observed 4.03 °C loop

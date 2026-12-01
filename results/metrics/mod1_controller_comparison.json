@@ -1,0 +1,3038 @@
+[
+  {
+    "run_id": "BB-050",
+    "label": "BB-050 — On–off ±0.50 °C (SSR)",
+    "controller_type": "On–off (±0.50 °C)",
+    "switch_stage": "SSR",
+    "source_csv": "data/raw_telemetry/BB-050_20260330_120235.csv",
+    "sha256": "bb459fc2658426f770187de3e6c5b1255c75c10d921e9213d6b85d54deb01921",
+    "records": 6440,
+    "epoch_start_s": 1774861356.053,
+    "epoch_end_s": 1774873230.813,
+    "mean_dt_s": 1.8442,
+    "max_dt_s": 1.849,
+    "gaps_gt_5s": 0,
+    "observed_record_min": 197.91,
+    "initial_ctrl_c": 22.62,
+    "initial_5probe_c": [
+      22.62,
+      22.56,
+      22.31,
+      21.87,
+      22.31
+    ],
+    "first_ctrl_ge_42_min": 9.07,
+    "rise_10_90_min": 6.79,
+    "rise_10_90_interp_min": 6.76,
+    "holding_min": 120.16,
+    "settling_05_min": null,
+    "settling_remaining_hold_min": null,
+    "settling_right_censored_artifact": false,
+    "overall_max_ctrl_c": 44.12,
+    "overall_max_ctrl_time_min": 11.37,
+    "overall_min_ctrl_c": 22.62,
+    "ctrl_max_hold_c": 44.12,
+    "ctrl_min_hold_c": 41.18,
+    "overshoot_c": 2.12,
+    "undershoot_c": 0.82,
+    "late_hold_means_c": [
+      42.762,
+      41.142,
+      37.448,
+      32.567,
+      36.179
+    ],
+    "late_hold_stds_c": [
+      0.686,
+      0.838,
+      0.366,
+      0.21,
+      0.666
+    ],
+    "late_range_5probe_c": 10.195,
+    "late_range_ctrl_wall1to3_c": 10.195,
+    "min_range_hold_c": 8.94,
+    "max_range_hold_c": 14.63,
+    "late_mse_offset_share_pct": 98.776,
+    "band_41_5_42_5_min_per_probe": [
+      39.79,
+      39.11,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "band_simultaneous_5probe_min": 0.0,
+    "ctrl_longest_uninterrupted_band_min": 2.28,
+    "ssr_sampled_transitions_hold": 25,
+    "ssr_sampled_duty_hold_pct": 23.52,
+    "late_ssr_sampled_duty_pct": 17.24,
+    "late_pid_cmd_mean_pct": null,
+    "H_cmd_h": null,
+    "E_cmd_300w_wh": null,
+    "H_ssr_sampled_h": 0.6221,
+    "E_ssr_sampled_300w_wh": 186.62,
+    "end_state": "COOLING",
+    "end_ctrl_c": 26.81,
+    "end_5probe_c": [
+      26.81,
+      26.25,
+      26.06,
+      25.56,
+      26.93
+    ],
+    "exact_12bit": {
+      "initial_ctrl_exact_c": 22.625,
+      "overall_max_ctrl_exact_c": 44.125,
+      "overall_min_ctrl_exact_c": 22.625,
+      "ctrl_max_hold_exact_c": 44.125,
+      "ctrl_min_hold_exact_c": 41.1875,
+      "overshoot_exact_c": 2.125,
+      "overshoot_exact_2dec_c": 2.13,
+      "undershoot_exact_c": 0.8125,
+      "undershoot_exact_2dec_c": 0.81,
+      "end_ctrl_exact_c": 26.8125,
+      "late_hold_means_exact_c": [
+        42.7659,
+        41.1461,
+        37.4516,
+        32.5702,
+        36.1829
+      ],
+      "late_hold_means_exact_2dec_c": [
+        42.77,
+        41.15,
+        37.45,
+        32.57,
+        36.18
+      ],
+      "late_hold_stds_exact_c": [
+        0.6868,
+        0.8374,
+        0.3656,
+        0.2101,
+        0.6655
+      ],
+      "late_hold_stds_exact_2dec_c": [
+        0.69,
+        0.84,
+        0.37,
+        0.21,
+        0.67
+      ],
+      "late_range_5probe_exact_c": 10.1957,
+      "late_range_5probe_exact_2dec_c": 10.2,
+      "late_truncation_bias_tw_c": {
+        "Control": -0.004204,
+        "Wall 1": -0.003681,
+        "Wall 2": -0.003419,
+        "Wall 3": -0.003034,
+        "Wall 4": -0.003573
+      }
+    },
+    "gum_metrology": {
+      "u_cal_1sigma_c": 0.167,
+      "u_diff_2probe_1sigma_c": 0.236,
+      "u_cal_rect_1sigma_c": 0.289,
+      "u_diff_2probe_rect_1sigma_c": 0.408,
+      "u_quant_12bit_c": 0.018,
+      "u_combined_per_probe_1sigma_c": [
+        0.707,
+        0.854,
+        0.402,
+        0.269,
+        0.686
+      ],
+      "u_combined_ctrl_1sigma_c": 0.707,
+      "u_combined_per_probe_rect_1sigma_c": [
+        0.745,
+        0.886,
+        0.466,
+        0.357,
+        0.726
+      ],
+      "u_combined_ctrl_rect_1sigma_c": 0.745,
+      "late_hold_means_gum_2dec_c": [
+        42.76,
+        41.14,
+        37.45,
+        32.57,
+        36.18
+      ],
+      "late_hold_stds_gum_2dec_c": [
+        0.69,
+        0.84,
+        0.37,
+        0.21,
+        0.67
+      ],
+      "late_range_5probe_gum_2dec_c": 10.19,
+      "quantization_code_occupancy": {
+        "Control": {
+          "n_samples": 488,
+          "distinct_codes": 36,
+          "codes_exact_c": [
+            41.3125,
+            41.375,
+            41.4375,
+            41.5,
+            41.5625,
+            41.625,
+            41.6875,
+            41.75,
+            41.8125,
+            41.875,
+            41.9375,
+            42.0,
+            42.0625,
+            42.125,
+            42.1875,
+            42.25,
+            42.3125,
+            42.375,
+            42.4375,
+            42.5,
+            42.5625,
+            42.625,
+            42.6875,
+            42.75,
+            42.8125,
+            42.875,
+            42.9375,
+            43.0,
+            43.0625,
+            43.125,
+            43.1875,
+            43.25,
+            43.3125,
+            43.375,
+            43.4375,
+            43.5
+          ],
+          "counts": [
+            16,
+            15,
+            7,
+            6,
+            7,
+            5,
+            9,
+            5,
+            6,
+            7,
+            7,
+            7,
+            5,
+            7,
+            4,
+            10,
+            7,
+            9,
+            8,
+            6,
+            6,
+            11,
+            7,
+            9,
+            10,
+            12,
+            16,
+            19,
+            19,
+            20,
+            24,
+            26,
+            33,
+            46,
+            67,
+            10
+          ],
+          "dominant_code_exact_c": 43.4375,
+          "max_code_share_pct": 13.73,
+          "sample_mean_trunc_bias_c": -0.004201,
+          "time_weighted_trunc_bias_c": -0.004204
+        },
+        "Wall 1": {
+          "n_samples": 488,
+          "distinct_codes": 44,
+          "codes_exact_c": [
+            39.375,
+            39.4375,
+            39.5,
+            39.5625,
+            39.625,
+            39.6875,
+            39.75,
+            39.8125,
+            39.875,
+            39.9375,
+            40.0,
+            40.0625,
+            40.125,
+            40.1875,
+            40.25,
+            40.3125,
+            40.375,
+            40.4375,
+            40.5,
+            40.5625,
+            40.625,
+            40.6875,
+            40.75,
+            40.8125,
+            40.875,
+            40.9375,
+            41.0,
+            41.0625,
+            41.125,
+            41.1875,
+            41.25,
+            41.3125,
+            41.375,
+            41.4375,
+            41.5,
+            41.5625,
+            41.625,
+            41.6875,
+            41.75,
+            41.8125,
+            41.875,
+            41.9375,
+            42.0,
+            42.0625
+          ],
+          "counts": [
+            5,
+            14,
+            8,
+            6,
+            8,
+            7,
+            7,
+            5,
+            7,
+            5,
+            6,
+            7,
+            4,
+            6,
+            5,
+            6,
+            4,
+            7,
+            5,
+            5,
+            5,
+            7,
+            6,
+            8,
+            7,
+            7,
+            7,
+            10,
+            10,
+            14,
+            10,
+            13,
+            14,
+            13,
+            14,
+            12,
+            17,
+            17,
+            15,
+            21,
+            22,
+            30,
+            44,
+            38
+          ],
+          "dominant_code_exact_c": 42.0,
+          "max_code_share_pct": 9.02,
+          "sample_mean_trunc_bias_c": -0.003678,
+          "time_weighted_trunc_bias_c": -0.003681
+        },
+        "Wall 2": {
+          "n_samples": 488,
+          "distinct_codes": 21,
+          "codes_exact_c": [
+            36.625,
+            36.6875,
+            36.75,
+            36.8125,
+            36.875,
+            36.9375,
+            37.0,
+            37.0625,
+            37.125,
+            37.1875,
+            37.25,
+            37.3125,
+            37.375,
+            37.4375,
+            37.5,
+            37.5625,
+            37.625,
+            37.6875,
+            37.75,
+            37.8125,
+            37.875
+          ],
+          "counts": [
+            2,
+            26,
+            15,
+            14,
+            11,
+            11,
+            10,
+            11,
+            12,
+            16,
+            13,
+            15,
+            15,
+            18,
+            18,
+            26,
+            37,
+            55,
+            95,
+            67,
+            1
+          ],
+          "dominant_code_exact_c": 37.75,
+          "max_code_share_pct": 19.47,
+          "sample_mean_trunc_bias_c": -0.003417,
+          "time_weighted_trunc_bias_c": -0.003419
+        },
+        "Wall 3": {
+          "n_samples": 488,
+          "distinct_codes": 12,
+          "codes_exact_c": [
+            32.1875,
+            32.25,
+            32.3125,
+            32.375,
+            32.4375,
+            32.5,
+            32.5625,
+            32.625,
+            32.6875,
+            32.75,
+            32.8125,
+            32.875
+          ],
+          "counts": [
+            1,
+            54,
+            54,
+            35,
+            31,
+            37,
+            35,
+            32,
+            43,
+            69,
+            49,
+            48
+          ],
+          "dominant_code_exact_c": 32.75,
+          "max_code_share_pct": 14.14,
+          "sample_mean_trunc_bias_c": -0.003038,
+          "time_weighted_trunc_bias_c": -0.003034
+        },
+        "Wall 4": {
+          "n_samples": 488,
+          "distinct_codes": 37,
+          "codes_exact_c": [
+            34.875,
+            34.9375,
+            35.0,
+            35.0625,
+            35.125,
+            35.1875,
+            35.25,
+            35.3125,
+            35.375,
+            35.4375,
+            35.5,
+            35.5625,
+            35.625,
+            35.6875,
+            35.75,
+            35.8125,
+            35.875,
+            35.9375,
+            36.0,
+            36.0625,
+            36.125,
+            36.1875,
+            36.25,
+            36.3125,
+            36.375,
+            36.4375,
+            36.5,
+            36.5625,
+            36.625,
+            36.6875,
+            36.75,
+            36.8125,
+            36.875,
+            36.9375,
+            37.0,
+            37.0625,
+            37.125
+          ],
+          "counts": [
+            10,
+            20,
+            10,
+            8,
+            8,
+            10,
+            7,
+            7,
+            6,
+            11,
+            10,
+            7,
+            10,
+            9,
+            13,
+            8,
+            10,
+            8,
+            9,
+            11,
+            10,
+            7,
+            11,
+            12,
+            14,
+            19,
+            15,
+            23,
+            15,
+            29,
+            36,
+            39,
+            17,
+            11,
+            28,
+            9,
+            1
+          ],
+          "dominant_code_exact_c": 36.8125,
+          "max_code_share_pct": 7.99,
+          "sample_mean_trunc_bias_c": -0.003576,
+          "time_weighted_trunc_bias_c": -0.003573
+        }
+      }
+    },
+    "mse_decomposition_3way": {
+      "truncated_csv": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 38.0198,
+        "mse_5probe_mean_c2": 29.3376,
+        "pooled_offset_share_pct": 98.7764,
+        "global_mean_target_deficit_share_pct": 54.0,
+        "pure_inter_probe_spatial_var_share_pct": 44.776,
+        "intra_probe_temporal_var_share_pct": 1.2236,
+        "per_probe_offset_shares_pct": {
+          "Control": 55.181,
+          "Wall 1": 51.171,
+          "Wall 2": 99.356,
+          "Wall 3": 99.951,
+          "Wall 4": 98.708
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 80.873
+      },
+      "exact_12bit": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 38.0233,
+        "mse_5probe_mean_c2": 29.3114,
+        "pooled_offset_share_pct": 98.7762,
+        "global_mean_target_deficit_share_pct": 53.951,
+        "pure_inter_probe_spatial_var_share_pct": 44.825,
+        "intra_probe_temporal_var_share_pct": 1.2238,
+        "per_probe_offset_shares_pct": {
+          "Control": 55.427,
+          "Wall 1": 50.979,
+          "Wall 2": 99.358,
+          "Wall 3": 99.95,
+          "Wall 4": 98.708
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 80.885
+      }
+    },
+    "multi_band_residence": {
+      "band_41_5_42_5_controller": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "per_probe_min": [
+          39.79,
+          39.11,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          33.11,
+          32.55,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 2.28
+      },
+      "band_40_5_41_5_kablau_drone_safe": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "per_probe_min": [
+          16.27,
+          37.51,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          13.54,
+          31.22,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 1.57
+      },
+      "band_40_0_42_5_broad_hyperthermia": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "per_probe_min": [
+          53.29,
+          89.78,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          44.35,
+          74.72,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 4.52
+      },
+      "band_32_0_33_5_varroa_reproductive_optimum": {
+        "band_c": [
+          32.0,
+          33.5
+        ],
+        "per_probe_min": [
+          0.0,
+          0.0,
+          0.0,
+          68.02,
+          2.03
+        ],
+        "per_probe_pct": [
+          0.0,
+          0.0,
+          0.0,
+          56.6,
+          1.69
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      },
+      "below_40_0_sublethal_zone": {
+        "band_c": [
+          -100.0,
+          39.9999
+        ],
+        "per_probe_min": [
+          0.0,
+          26.72,
+          120.16,
+          120.16,
+          120.16
+        ],
+        "per_probe_pct": [
+          0.0,
+          22.24,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      }
+    },
+    "energy_and_hold_duty": {
+      "H_effective_total_h": 0.6221,
+      "E_effective_total_300w_wh": 186.62,
+      "E_heating_contiguous_300w_wh": 45.33,
+      "E_holding_contiguous_300w_wh": 141.29,
+      "E_holding_strict_wn0_300w_wh": 141.29,
+      "hold_share_contiguous_pct": 75.71,
+      "hold_share_strict_wn0_pct": 75.71,
+      "holding_span_strict_min": 120.16,
+      "holding_span_contiguous_min": 120.19,
+      "full_hold_pid_mean_strict_pct": null,
+      "full_hold_pid_mean_contiguous_pct": null,
+      "full_hold_ssr1_strict_pct": 23.52,
+      "full_hold_ssr1_contiguous_pct": 23.51,
+      "late_hold_pid_mean_strict_pct": null,
+      "late_hold_ssr1_strict_pct": 17.24
+    },
+    "gap_after_prev_run_min": null,
+    "prev_run_id": null
+  },
+  {
+    "run_id": "BB-025",
+    "label": "BB-025 — On–off ±0.25 °C (SSR)",
+    "controller_type": "On–off (±0.25 °C)",
+    "switch_stage": "SSR",
+    "source_csv": "data/raw_telemetry/BB-025_20260330_160645.csv",
+    "sha256": "ca4b8c7bd9cdfe8014a9b9e6f0b62a150af2613926f25a9c93f366a9154a4d64",
+    "records": 13554,
+    "epoch_start_s": 1774876006.113,
+    "epoch_end_s": 1774901007.443,
+    "mean_dt_s": 1.8447,
+    "max_dt_s": 1.849,
+    "gaps_gt_5s": 0,
+    "observed_record_min": 416.69,
+    "initial_ctrl_c": 25.18,
+    "initial_5probe_c": [
+      25.18,
+      24.93,
+      24.56,
+      24.0,
+      25.18
+    ],
+    "first_ctrl_ge_42_min": 7.9,
+    "rise_10_90_min": 5.9,
+    "rise_10_90_interp_min": 5.89,
+    "holding_min": 120.2,
+    "settling_05_min": 126.65,
+    "settling_remaining_hold_min": 1.45,
+    "settling_right_censored_artifact": true,
+    "overall_max_ctrl_c": 44.25,
+    "overall_max_ctrl_time_min": 10.64,
+    "overall_min_ctrl_c": 22.87,
+    "ctrl_max_hold_c": 44.25,
+    "ctrl_min_hold_c": 41.5,
+    "overshoot_c": 2.25,
+    "undershoot_c": 0.5,
+    "late_hold_means_c": [
+      42.382,
+      40.677,
+      37.212,
+      32.612,
+      36.132
+    ],
+    "late_hold_stds_c": [
+      0.441,
+      0.565,
+      0.231,
+      0.094,
+      0.409
+    ],
+    "late_range_5probe_c": 9.77,
+    "late_range_ctrl_wall1to3_c": 9.77,
+    "min_range_hold_c": 9.06,
+    "max_range_hold_c": 13.69,
+    "late_mse_offset_share_pct": 99.498,
+    "band_41_5_42_5_min_per_probe": [
+      60.59,
+      4.18,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "band_simultaneous_5probe_min": 0.0,
+    "ctrl_longest_uninterrupted_band_min": 4.15,
+    "ssr_sampled_transitions_hold": 31,
+    "ssr_sampled_duty_hold_pct": 21.62,
+    "late_ssr_sampled_duty_pct": 22.18,
+    "late_pid_cmd_mean_pct": null,
+    "H_cmd_h": null,
+    "E_cmd_300w_wh": null,
+    "H_ssr_sampled_h": 0.5648,
+    "E_ssr_sampled_300w_wh": 169.44,
+    "end_state": "COOLING",
+    "end_ctrl_c": 22.87,
+    "end_5probe_c": [
+      22.87,
+      22.43,
+      22.62,
+      22.43,
+      23.31
+    ],
+    "exact_12bit": {
+      "initial_ctrl_exact_c": 25.1875,
+      "overall_max_ctrl_exact_c": 44.25,
+      "overall_min_ctrl_exact_c": 22.875,
+      "ctrl_max_hold_exact_c": 44.25,
+      "ctrl_min_hold_exact_c": 41.5,
+      "overshoot_exact_c": 2.25,
+      "overshoot_exact_2dec_c": 2.25,
+      "undershoot_exact_c": 0.5,
+      "undershoot_exact_2dec_c": 0.5,
+      "end_ctrl_exact_c": 22.875,
+      "late_hold_means_exact_c": [
+        42.3865,
+        40.6811,
+        37.2156,
+        32.6155,
+        36.1356
+      ],
+      "late_hold_means_exact_2dec_c": [
+        42.39,
+        40.68,
+        37.22,
+        32.62,
+        36.14
+      ],
+      "late_hold_stds_exact_c": [
+        0.4409,
+        0.566,
+        0.2311,
+        0.0947,
+        0.41
+      ],
+      "late_hold_stds_exact_2dec_c": [
+        0.44,
+        0.57,
+        0.23,
+        0.09,
+        0.41
+      ],
+      "late_range_5probe_exact_c": 9.771,
+      "late_range_5probe_exact_2dec_c": 9.77,
+      "late_truncation_bias_tw_c": {
+        "Control": -0.004004,
+        "Wall 1": -0.003737,
+        "Wall 2": -0.003942,
+        "Wall 3": -0.003039,
+        "Wall 4": -0.003866
+      }
+    },
+    "gum_metrology": {
+      "u_cal_1sigma_c": 0.167,
+      "u_diff_2probe_1sigma_c": 0.236,
+      "u_cal_rect_1sigma_c": 0.289,
+      "u_diff_2probe_rect_1sigma_c": 0.408,
+      "u_quant_12bit_c": 0.018,
+      "u_combined_per_probe_1sigma_c": [
+        0.472,
+        0.59,
+        0.286,
+        0.193,
+        0.443
+      ],
+      "u_combined_ctrl_1sigma_c": 0.472,
+      "u_combined_per_probe_rect_1sigma_c": [
+        0.527,
+        0.636,
+        0.37,
+        0.304,
+        0.502
+      ],
+      "u_combined_ctrl_rect_1sigma_c": 0.527,
+      "late_hold_means_gum_2dec_c": [
+        42.38,
+        40.68,
+        37.21,
+        32.61,
+        36.13
+      ],
+      "late_hold_stds_gum_2dec_c": [
+        0.44,
+        0.57,
+        0.23,
+        0.09,
+        0.41
+      ],
+      "late_range_5probe_gum_2dec_c": 9.77,
+      "quantization_code_occupancy": {
+        "Control": {
+          "n_samples": 488,
+          "distinct_codes": 22,
+          "codes_exact_c": [
+            41.625,
+            41.6875,
+            41.75,
+            41.8125,
+            41.875,
+            41.9375,
+            42.0,
+            42.0625,
+            42.125,
+            42.1875,
+            42.25,
+            42.3125,
+            42.375,
+            42.4375,
+            42.5,
+            42.5625,
+            42.625,
+            42.6875,
+            42.75,
+            42.8125,
+            42.875,
+            42.9375
+          ],
+          "counts": [
+            29,
+            21,
+            22,
+            13,
+            14,
+            15,
+            21,
+            18,
+            12,
+            15,
+            16,
+            15,
+            17,
+            16,
+            17,
+            18,
+            22,
+            18,
+            32,
+            40,
+            55,
+            42
+          ],
+          "dominant_code_exact_c": 42.875,
+          "max_code_share_pct": 11.27,
+          "sample_mean_trunc_bias_c": -0.004011,
+          "time_weighted_trunc_bias_c": -0.004004
+        },
+        "Wall 1": {
+          "n_samples": 488,
+          "distinct_codes": 29,
+          "codes_exact_c": [
+            39.6875,
+            39.75,
+            39.8125,
+            39.875,
+            39.9375,
+            40.0,
+            40.0625,
+            40.125,
+            40.1875,
+            40.25,
+            40.3125,
+            40.375,
+            40.4375,
+            40.5,
+            40.5625,
+            40.625,
+            40.6875,
+            40.75,
+            40.8125,
+            40.875,
+            40.9375,
+            41.0,
+            41.0625,
+            41.125,
+            41.1875,
+            41.25,
+            41.3125,
+            41.375,
+            41.4375
+          ],
+          "counts": [
+            5,
+            26,
+            16,
+            18,
+            11,
+            15,
+            18,
+            16,
+            12,
+            12,
+            13,
+            11,
+            13,
+            13,
+            13,
+            12,
+            13,
+            12,
+            16,
+            12,
+            17,
+            12,
+            19,
+            19,
+            16,
+            28,
+            28,
+            47,
+            25
+          ],
+          "dominant_code_exact_c": 41.375,
+          "max_code_share_pct": 9.63,
+          "sample_mean_trunc_bias_c": -0.003735,
+          "time_weighted_trunc_bias_c": -0.003737
+        },
+        "Wall 2": {
+          "n_samples": 488,
+          "distinct_codes": 12,
+          "codes_exact_c": [
+            36.8125,
+            36.875,
+            36.9375,
+            37.0,
+            37.0625,
+            37.125,
+            37.1875,
+            37.25,
+            37.3125,
+            37.375,
+            37.4375,
+            37.5
+          ],
+          "counts": [
+            39,
+            37,
+            24,
+            34,
+            32,
+            25,
+            28,
+            29,
+            39,
+            48,
+            94,
+            59
+          ],
+          "dominant_code_exact_c": 37.4375,
+          "max_code_share_pct": 19.26,
+          "sample_mean_trunc_bias_c": -0.003934,
+          "time_weighted_trunc_bias_c": -0.003942
+        },
+        "Wall 3": {
+          "n_samples": 488,
+          "distinct_codes": 6,
+          "codes_exact_c": [
+            32.4375,
+            32.5,
+            32.5625,
+            32.625,
+            32.6875,
+            32.75
+          ],
+          "counts": [
+            11,
+            122,
+            82,
+            76,
+            109,
+            88
+          ],
+          "dominant_code_exact_c": 32.5,
+          "max_code_share_pct": 25.0,
+          "sample_mean_trunc_bias_c": -0.003043,
+          "time_weighted_trunc_bias_c": -0.003039
+        },
+        "Wall 4": {
+          "n_samples": 488,
+          "distinct_codes": 22,
+          "codes_exact_c": [
+            35.4375,
+            35.5,
+            35.5625,
+            35.625,
+            35.6875,
+            35.75,
+            35.8125,
+            35.875,
+            35.9375,
+            36.0,
+            36.0625,
+            36.125,
+            36.1875,
+            36.25,
+            36.3125,
+            36.375,
+            36.4375,
+            36.5,
+            36.5625,
+            36.625,
+            36.6875,
+            36.75
+          ],
+          "counts": [
+            7,
+            37,
+            33,
+            16,
+            20,
+            17,
+            17,
+            20,
+            24,
+            11,
+            16,
+            21,
+            15,
+            19,
+            14,
+            27,
+            23,
+            27,
+            33,
+            63,
+            27,
+            1
+          ],
+          "dominant_code_exact_c": 36.625,
+          "max_code_share_pct": 12.91,
+          "sample_mean_trunc_bias_c": -0.003868,
+          "time_weighted_trunc_bias_c": -0.003866
+        }
+      }
+    },
+    "mse_decomposition_3way": {
+      "truncated_csv": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.8032,
+        "mse_5probe_mean_c2": 29.626,
+        "pooled_offset_share_pct": 99.4979,
+        "global_mean_target_deficit_share_pct": 59.453,
+        "pure_inter_probe_spatial_var_share_pct": 40.045,
+        "intra_probe_temporal_var_share_pct": 0.5021,
+        "per_probe_offset_shares_pct": {
+          "Control": 42.974,
+          "Wall 1": 84.544,
+          "Wall 2": 99.768,
+          "Wall 3": 99.99,
+          "Wall 4": 99.516
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 85.358
+      },
+      "exact_12bit": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.8069,
+        "mse_5probe_mean_c2": 29.5969,
+        "pooled_offset_share_pct": 99.4964,
+        "global_mean_target_deficit_share_pct": 59.406,
+        "pure_inter_probe_spatial_var_share_pct": 40.09,
+        "intra_probe_temporal_var_share_pct": 0.5036,
+        "per_probe_offset_shares_pct": {
+          "Control": 43.459,
+          "Wall 1": 84.447,
+          "Wall 2": 99.767,
+          "Wall 3": 99.99,
+          "Wall 4": 99.514
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 85.435
+      }
+    },
+    "multi_band_residence": {
+      "band_41_5_42_5_controller": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "per_probe_min": [
+          60.59,
+          4.18,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          50.41,
+          3.48,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 4.15
+      },
+      "band_40_5_41_5_kablau_drone_safe": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "per_probe_min": [
+          0.18,
+          69.14,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          0.15,
+          57.52,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.06
+      },
+      "band_40_0_42_5_broad_hyperthermia": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "per_probe_min": [
+          60.59,
+          95.13,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          50.41,
+          79.14,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 4.15
+      },
+      "band_32_0_33_5_varroa_reproductive_optimum": {
+        "band_c": [
+          32.0,
+          33.5
+        ],
+        "per_probe_min": [
+          0.0,
+          0.0,
+          0.0,
+          89.81,
+          0.0
+        ],
+        "per_probe_pct": [
+          0.0,
+          0.0,
+          0.0,
+          74.72,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      },
+      "below_40_0_sublethal_zone": {
+        "band_c": [
+          -100.0,
+          39.9999
+        ],
+        "per_probe_min": [
+          0.0,
+          21.53,
+          120.2,
+          120.2,
+          120.2
+        ],
+        "per_probe_pct": [
+          0.0,
+          17.91,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      }
+    },
+    "energy_and_hold_duty": {
+      "H_effective_total_h": 0.5648,
+      "E_effective_total_300w_wh": 169.44,
+      "E_heating_contiguous_300w_wh": 39.49,
+      "E_holding_contiguous_300w_wh": 129.94,
+      "E_holding_strict_wn0_300w_wh": 129.94,
+      "hold_share_contiguous_pct": 76.69,
+      "hold_share_strict_wn0_pct": 76.69,
+      "holding_span_strict_min": 120.2,
+      "holding_span_contiguous_min": 120.23,
+      "full_hold_pid_mean_strict_pct": null,
+      "full_hold_pid_mean_contiguous_pct": null,
+      "full_hold_ssr1_strict_pct": 21.62,
+      "full_hold_ssr1_contiguous_pct": 21.62,
+      "late_hold_pid_mean_strict_pct": null,
+      "late_hold_ssr1_strict_pct": 22.18
+    },
+    "gap_after_prev_run_min": 46.25,
+    "prev_run_id": "BB-050"
+  },
+  {
+    "run_id": "Run-1",
+    "label": "Run 1 — Cond. PI 42.0 °C (SSR)",
+    "controller_type": "Cond. PI (Kp=15, Ki=0.10)",
+    "switch_stage": "SSR",
+    "source_csv": "data/raw_telemetry/Run-1_SSR_20260331_110825.csv",
+    "sha256": "f388cdca6d3ac0eaa0eedc2c9506e274f7a0b573abae9a1c883dabf27e37fc66",
+    "records": 7842,
+    "epoch_start_s": 1774944506.678,
+    "epoch_end_s": 1774958998.615,
+    "mean_dt_s": 1.8482,
+    "max_dt_s": 1.852,
+    "gaps_gt_5s": 0,
+    "observed_record_min": 241.53,
+    "initial_ctrl_c": 23.81,
+    "initial_5probe_c": [
+      23.81,
+      23.37,
+      23.37,
+      23.12,
+      23.5
+    ],
+    "first_ctrl_ge_42_min": 9.94,
+    "rise_10_90_min": 6.4,
+    "rise_10_90_interp_min": 6.4,
+    "holding_min": 120.22,
+    "settling_05_min": 23.28,
+    "settling_remaining_hold_min": 106.88,
+    "settling_right_censored_artifact": false,
+    "overall_max_ctrl_c": 43.06,
+    "overall_max_ctrl_time_min": 12.04,
+    "overall_min_ctrl_c": 23.81,
+    "ctrl_max_hold_c": 43.06,
+    "ctrl_min_hold_c": 40.87,
+    "overshoot_c": 1.06,
+    "undershoot_c": 1.13,
+    "late_hold_means_c": [
+      42.013,
+      40.404,
+      36.983,
+      32.377,
+      31.148
+    ],
+    "late_hold_stds_c": [
+      0.045,
+      0.059,
+      0.047,
+      0.05,
+      0.067
+    ],
+    "late_range_5probe_c": 10.865,
+    "late_range_ctrl_wall1to3_c": 9.636,
+    "min_range_hold_c": 10.75,
+    "max_range_hold_c": 14.75,
+    "late_mse_offset_share_pct": 99.994,
+    "band_41_5_42_5_min_per_probe": [
+      110.09,
+      3.39,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "band_simultaneous_5probe_min": 0.0,
+    "ctrl_longest_uninterrupted_band_min": 106.88,
+    "ssr_sampled_transitions_hold": 1281,
+    "ssr_sampled_duty_hold_pct": 32.42,
+    "late_ssr_sampled_duty_pct": 33.33,
+    "late_pid_cmd_mean_pct": 22.48,
+    "H_cmd_h": 0.6141,
+    "E_cmd_300w_wh": 184.23,
+    "H_ssr_sampled_h": 0.7978,
+    "E_ssr_sampled_300w_wh": 239.35,
+    "end_state": "DONE",
+    "end_ctrl_c": 25.0,
+    "end_5probe_c": [
+      25.0,
+      24.56,
+      24.62,
+      24.31,
+      25.37
+    ],
+    "exact_12bit": {
+      "initial_ctrl_exact_c": 23.8125,
+      "overall_max_ctrl_exact_c": 43.0625,
+      "overall_min_ctrl_exact_c": 23.8125,
+      "ctrl_max_hold_exact_c": 43.0625,
+      "ctrl_min_hold_exact_c": 40.875,
+      "overshoot_exact_c": 1.0625,
+      "overshoot_exact_2dec_c": 1.06,
+      "undershoot_exact_c": 1.125,
+      "undershoot_exact_2dec_c": 1.13,
+      "end_ctrl_exact_c": 25.0,
+      "late_hold_means_exact_c": [
+        42.0148,
+        40.4083,
+        36.9866,
+        32.3817,
+        31.1515
+      ],
+      "late_hold_means_exact_2dec_c": [
+        42.01,
+        40.41,
+        36.99,
+        32.38,
+        31.15
+      ],
+      "late_hold_stds_exact_c": [
+        0.0439,
+        0.0582,
+        0.0441,
+        0.052,
+        0.0669
+      ],
+      "late_hold_stds_exact_2dec_c": [
+        0.04,
+        0.06,
+        0.04,
+        0.05,
+        0.07
+      ],
+      "late_range_5probe_exact_c": 10.8633,
+      "late_range_5probe_exact_2dec_c": 10.86,
+      "late_truncation_bias_tw_c": {
+        "Control": -0.002094,
+        "Wall 1": -0.004501,
+        "Wall 2": -0.003251,
+        "Wall 3": -0.005185,
+        "Wall 4": -0.003982
+      }
+    },
+    "gum_metrology": {
+      "u_cal_1sigma_c": 0.167,
+      "u_diff_2probe_1sigma_c": 0.236,
+      "u_cal_rect_1sigma_c": 0.289,
+      "u_diff_2probe_rect_1sigma_c": 0.408,
+      "u_quant_12bit_c": 0.018,
+      "u_combined_per_probe_1sigma_c": [
+        0.173,
+        0.177,
+        0.173,
+        0.176,
+        0.18
+      ],
+      "u_combined_ctrl_1sigma_c": 0.173,
+      "u_combined_per_probe_rect_1sigma_c": [
+        0.293,
+        0.295,
+        0.293,
+        0.294,
+        0.297
+      ],
+      "u_combined_ctrl_rect_1sigma_c": 0.293,
+      "late_hold_means_gum_2dec_c": [
+        42.01,
+        40.4,
+        36.98,
+        32.38,
+        31.15
+      ],
+      "late_hold_stds_gum_2dec_c": [
+        0.04,
+        0.06,
+        0.05,
+        0.05,
+        0.07
+      ],
+      "late_range_5probe_gum_2dec_c": 10.87,
+      "quantization_code_occupancy": {
+        "Control": {
+          "n_samples": 487,
+          "distinct_codes": 4,
+          "codes_exact_c": [
+            41.9375,
+            42.0,
+            42.0625,
+            42.125
+          ],
+          "counts": [
+            73,
+            229,
+            182,
+            3
+          ],
+          "dominant_code_exact_c": 42.0,
+          "max_code_share_pct": 47.02,
+          "sample_mean_trunc_bias_c": -0.002089,
+          "time_weighted_trunc_bias_c": -0.002094
+        },
+        "Wall 1": {
+          "n_samples": 487,
+          "distinct_codes": 4,
+          "codes_exact_c": [
+            40.3125,
+            40.375,
+            40.4375,
+            40.5
+          ],
+          "counts": [
+            61,
+            195,
+            142,
+            89
+          ],
+          "dominant_code_exact_c": 40.375,
+          "max_code_share_pct": 40.04,
+          "sample_mean_trunc_bias_c": -0.004502,
+          "time_weighted_trunc_bias_c": -0.004501
+        },
+        "Wall 2": {
+          "n_samples": 487,
+          "distinct_codes": 3,
+          "codes_exact_c": [
+            36.9375,
+            37.0,
+            37.0625
+          ],
+          "counts": [
+            184,
+            223,
+            80
+          ],
+          "dominant_code_exact_c": 37.0,
+          "max_code_share_pct": 45.79,
+          "sample_mean_trunc_bias_c": -0.003244,
+          "time_weighted_trunc_bias_c": -0.003251
+        },
+        "Wall 3": {
+          "n_samples": 487,
+          "distinct_codes": 4,
+          "codes_exact_c": [
+            32.3125,
+            32.375,
+            32.4375,
+            32.5
+          ],
+          "counts": [
+            141,
+            156,
+            186,
+            4
+          ],
+          "dominant_code_exact_c": 32.4375,
+          "max_code_share_pct": 38.19,
+          "sample_mean_trunc_bias_c": -0.00519,
+          "time_weighted_trunc_bias_c": -0.005185
+        },
+        "Wall 4": {
+          "n_samples": 487,
+          "distinct_codes": 5,
+          "codes_exact_c": [
+            31.0,
+            31.0625,
+            31.125,
+            31.1875,
+            31.25
+          ],
+          "counts": [
+            2,
+            112,
+            151,
+            120,
+            102
+          ],
+          "dominant_code_exact_c": 31.125,
+          "max_code_share_pct": 31.01,
+          "sample_mean_trunc_bias_c": -0.003973,
+          "time_weighted_trunc_bias_c": -0.003982
+        }
+      }
+    },
+    "mse_decomposition_3way": {
+      "truncated_csv": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 36.5848,
+        "mse_5probe_mean_c2": 47.6235,
+        "pooled_offset_share_pct": 99.9938,
+        "global_mean_target_deficit_share_pct": 61.576,
+        "pure_inter_probe_spatial_var_share_pct": 38.418,
+        "intra_probe_temporal_var_share_pct": 0.0062,
+        "per_probe_offset_shares_pct": {
+          "Control": 7.42,
+          "Wall 1": 99.865,
+          "Wall 2": 99.991,
+          "Wall 3": 99.997,
+          "Wall 4": 99.996
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 81.454
+      },
+      "exact_12bit": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 36.5886,
+        "mse_5probe_mean_c2": 47.5768,
+        "pooled_offset_share_pct": 99.9939,
+        "global_mean_target_deficit_share_pct": 61.55,
+        "pure_inter_probe_spatial_var_share_pct": 38.444,
+        "intra_probe_temporal_var_share_pct": 0.0061,
+        "per_probe_offset_shares_pct": {
+          "Control": 10.195,
+          "Wall 1": 99.867,
+          "Wall 2": 99.992,
+          "Wall 3": 99.997,
+          "Wall 4": 99.996
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 82.009
+      }
+    },
+    "multi_band_residence": {
+      "band_41_5_42_5_controller": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "per_probe_min": [
+          110.09,
+          3.39,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          91.57,
+          2.82,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 106.88
+      },
+      "band_40_5_41_5_kablau_drone_safe": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "per_probe_min": [
+          6.22,
+          15.5,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          5.18,
+          12.89,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 6.13
+      },
+      "band_40_0_42_5_broad_hyperthermia": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "per_probe_min": [
+          115.91,
+          112.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          96.41,
+          93.29,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 115.11
+      },
+      "band_32_0_33_5_varroa_reproductive_optimum": {
+        "band_c": [
+          32.0,
+          33.5
+        ],
+        "per_probe_min": [
+          0.0,
+          0.0,
+          0.0,
+          53.73,
+          0.0
+        ],
+        "per_probe_pct": [
+          0.0,
+          0.0,
+          0.0,
+          44.7,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      },
+      "below_40_0_sublethal_zone": {
+        "band_c": [
+          -100.0,
+          39.9999
+        ],
+        "per_probe_min": [
+          0.0,
+          8.07,
+          120.22,
+          120.22,
+          120.22
+        ],
+        "per_probe_pct": [
+          0.0,
+          6.71,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      }
+    },
+    "energy_and_hold_duty": {
+      "H_effective_total_h": 0.6141,
+      "E_effective_total_300w_wh": 184.23,
+      "E_heating_contiguous_300w_wh": 43.88,
+      "E_holding_contiguous_300w_wh": 140.35,
+      "E_holding_strict_wn0_300w_wh": 140.32,
+      "hold_share_contiguous_pct": 76.18,
+      "hold_share_strict_wn0_pct": 76.16,
+      "holding_span_strict_min": 120.22,
+      "holding_span_contiguous_min": 120.25,
+      "full_hold_pid_mean_strict_pct": 23.34,
+      "full_hold_pid_mean_contiguous_pct": 23.34,
+      "full_hold_ssr1_strict_pct": 32.42,
+      "full_hold_ssr1_contiguous_pct": 32.44,
+      "late_hold_pid_mean_strict_pct": 22.48,
+      "late_hold_ssr1_strict_pct": 33.33
+    },
+    "gap_after_prev_run_min": 724.99,
+    "prev_run_id": "BB-025"
+  },
+  {
+    "run_id": "Run-2",
+    "label": "Run 2 — Cond. PI 42.0 °C (Triac)",
+    "controller_type": "Cond. PI (Kp=15, Ki=0.10)",
+    "switch_stage": "Triac",
+    "source_csv": "data/raw_telemetry/Run-2_Triac_20260401_180201.csv",
+    "sha256": "9ece403ad32bca4d799352e6cbd14c7e584a4ca4762c7750fa893953c1344710",
+    "records": 8186,
+    "epoch_start_s": 1775055722.829,
+    "epoch_end_s": 1775070842.076,
+    "mean_dt_s": 1.8472,
+    "max_dt_s": 1.853,
+    "gaps_gt_5s": 0,
+    "observed_record_min": 251.99,
+    "initial_ctrl_c": 25.37,
+    "initial_5probe_c": [
+      25.37,
+      25.18,
+      24.5,
+      23.62,
+      25.56
+    ],
+    "first_ctrl_ge_42_min": 8.01,
+    "rise_10_90_min": 5.76,
+    "rise_10_90_interp_min": 5.76,
+    "holding_min": 120.19,
+    "settling_05_min": 21.41,
+    "settling_remaining_hold_min": 106.79,
+    "settling_right_censored_artifact": false,
+    "overall_max_ctrl_c": 43.06,
+    "overall_max_ctrl_time_min": 10.23,
+    "overall_min_ctrl_c": 25.0,
+    "ctrl_max_hold_c": 43.06,
+    "ctrl_min_hold_c": 40.81,
+    "overshoot_c": 1.06,
+    "undershoot_c": 1.19,
+    "late_hold_means_c": [
+      42.009,
+      40.368,
+      36.978,
+      32.178,
+      38.108
+    ],
+    "late_hold_stds_c": [
+      0.06,
+      0.073,
+      0.054,
+      0.055,
+      0.061
+    ],
+    "late_range_5probe_c": 9.831,
+    "late_range_ctrl_wall1to3_c": 9.831,
+    "min_range_hold_c": 9.68,
+    "max_range_hold_c": 13.38,
+    "late_mse_offset_share_pct": 99.987,
+    "band_41_5_42_5_min_per_probe": [
+      109.9,
+      3.05,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "band_simultaneous_5probe_min": 0.0,
+    "ctrl_longest_uninterrupted_band_min": 106.79,
+    "ssr_sampled_transitions_hold": 1288,
+    "ssr_sampled_duty_hold_pct": 32.65,
+    "late_ssr_sampled_duty_pct": 33.27,
+    "late_pid_cmd_mean_pct": 22.55,
+    "H_cmd_h": 0.5713,
+    "E_cmd_300w_wh": 171.4,
+    "H_ssr_sampled_h": 0.77,
+    "E_ssr_sampled_300w_wh": 231.0,
+    "end_state": "DONE",
+    "end_ctrl_c": 25.0,
+    "end_5probe_c": [
+      25.0,
+      24.5,
+      24.56,
+      24.31,
+      25.56
+    ],
+    "exact_12bit": {
+      "initial_ctrl_exact_c": 25.375,
+      "overall_max_ctrl_exact_c": 43.0625,
+      "overall_min_ctrl_exact_c": 25.0,
+      "ctrl_max_hold_exact_c": 43.0625,
+      "ctrl_min_hold_exact_c": 40.8125,
+      "overshoot_exact_c": 1.0625,
+      "overshoot_exact_2dec_c": 1.06,
+      "undershoot_exact_c": 1.1875,
+      "undershoot_exact_2dec_c": 1.19,
+      "end_ctrl_exact_c": 25.0,
+      "late_hold_means_exact_c": [
+        42.0122,
+        40.3723,
+        36.981,
+        32.1821,
+        38.1122
+      ],
+      "late_hold_means_exact_2dec_c": [
+        42.01,
+        40.37,
+        36.98,
+        32.18,
+        38.11
+      ],
+      "late_hold_stds_exact_c": [
+        0.0582,
+        0.0745,
+        0.0515,
+        0.0532,
+        0.063
+      ],
+      "late_hold_stds_exact_2dec_c": [
+        0.06,
+        0.07,
+        0.05,
+        0.05,
+        0.06
+      ],
+      "late_range_5probe_exact_c": 9.8301,
+      "late_range_5probe_exact_2dec_c": 9.83,
+      "late_truncation_bias_tw_c": {
+        "Control": -0.003321,
+        "Wall 1": -0.004277,
+        "Wall 2": -0.003305,
+        "Wall 3": -0.00406,
+        "Wall 4": -0.004487
+      }
+    },
+    "gum_metrology": {
+      "u_cal_1sigma_c": 0.167,
+      "u_diff_2probe_1sigma_c": 0.236,
+      "u_cal_rect_1sigma_c": 0.289,
+      "u_diff_2probe_rect_1sigma_c": 0.408,
+      "u_quant_12bit_c": 0.018,
+      "u_combined_per_probe_1sigma_c": [
+        0.177,
+        0.183,
+        0.175,
+        0.176,
+        0.179
+      ],
+      "u_combined_ctrl_1sigma_c": 0.177,
+      "u_combined_per_probe_rect_1sigma_c": [
+        0.295,
+        0.299,
+        0.294,
+        0.294,
+        0.296
+      ],
+      "u_combined_ctrl_rect_1sigma_c": 0.295,
+      "late_hold_means_gum_2dec_c": [
+        42.01,
+        40.37,
+        36.98,
+        32.18,
+        38.11
+      ],
+      "late_hold_stds_gum_2dec_c": [
+        0.06,
+        0.07,
+        0.05,
+        0.06,
+        0.06
+      ],
+      "late_range_5probe_gum_2dec_c": 9.83,
+      "quantization_code_occupancy": {
+        "Control": {
+          "n_samples": 488,
+          "distinct_codes": 5,
+          "codes_exact_c": [
+            41.875,
+            41.9375,
+            42.0,
+            42.0625,
+            42.125
+          ],
+          "counts": [
+            4,
+            134,
+            140,
+            183,
+            27
+          ],
+          "dominant_code_exact_c": 42.0625,
+          "max_code_share_pct": 37.5,
+          "sample_mean_trunc_bias_c": -0.003315,
+          "time_weighted_trunc_bias_c": -0.003321
+        },
+        "Wall 1": {
+          "n_samples": 488,
+          "distinct_codes": 5,
+          "codes_exact_c": [
+            40.25,
+            40.3125,
+            40.375,
+            40.4375,
+            40.5
+          ],
+          "counts": [
+            77,
+            97,
+            115,
+            169,
+            30
+          ],
+          "dominant_code_exact_c": 40.4375,
+          "max_code_share_pct": 34.63,
+          "sample_mean_trunc_bias_c": -0.004273,
+          "time_weighted_trunc_bias_c": -0.004277
+        },
+        "Wall 2": {
+          "n_samples": 488,
+          "distinct_codes": 4,
+          "codes_exact_c": [
+            36.875,
+            36.9375,
+            37.0,
+            37.0625
+          ],
+          "counts": [
+            32,
+            166,
+            208,
+            82
+          ],
+          "dominant_code_exact_c": 37.0,
+          "max_code_share_pct": 42.62,
+          "sample_mean_trunc_bias_c": -0.003299,
+          "time_weighted_trunc_bias_c": -0.003305
+        },
+        "Wall 3": {
+          "n_samples": 488,
+          "distinct_codes": 3,
+          "codes_exact_c": [
+            32.125,
+            32.1875,
+            32.25
+          ],
+          "counts": [
+            199,
+            131,
+            158
+          ],
+          "dominant_code_exact_c": 32.125,
+          "max_code_share_pct": 40.78,
+          "sample_mean_trunc_bias_c": -0.004052,
+          "time_weighted_trunc_bias_c": -0.00406
+        },
+        "Wall 4": {
+          "n_samples": 488,
+          "distinct_codes": 4,
+          "codes_exact_c": [
+            38.0,
+            38.0625,
+            38.125,
+            38.1875
+          ],
+          "counts": [
+            65,
+            113,
+            167,
+            143
+          ],
+          "dominant_code_exact_c": 38.125,
+          "max_code_share_pct": 34.22,
+          "sample_mean_trunc_bias_c": -0.004488,
+          "time_weighted_trunc_bias_c": -0.004487
+        }
+      }
+    },
+    "mse_decomposition_3way": {
+      "truncated_csv": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.9281,
+        "mse_5probe_mean_c2": 27.9051,
+        "pooled_offset_share_pct": 99.9868,
+        "global_mean_target_deficit_share_pct": 59.418,
+        "pure_inter_probe_spatial_var_share_pct": 40.569,
+        "intra_probe_temporal_var_share_pct": 0.0132,
+        "per_probe_offset_shares_pct": {
+          "Control": 2.17,
+          "Wall 1": 99.802,
+          "Wall 2": 99.989,
+          "Wall 3": 99.997,
+          "Wall 4": 99.976
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 80.387
+      },
+      "exact_12bit": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.932,
+        "mse_5probe_mean_c2": 27.8728,
+        "pooled_offset_share_pct": 99.9868,
+        "global_mean_target_deficit_share_pct": 59.373,
+        "pure_inter_probe_spatial_var_share_pct": 40.614,
+        "intra_probe_temporal_var_share_pct": 0.0132,
+        "per_probe_offset_shares_pct": {
+          "Control": 4.211,
+          "Wall 1": 99.791,
+          "Wall 2": 99.989,
+          "Wall 3": 99.997,
+          "Wall 4": 99.974
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 80.792
+      }
+    },
+    "multi_band_residence": {
+      "band_41_5_42_5_controller": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "per_probe_min": [
+          109.9,
+          3.05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          91.44,
+          2.54,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 106.79
+      },
+      "band_40_5_41_5_kablau_drone_safe": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "per_probe_min": [
+          6.75,
+          10.26,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          5.61,
+          8.53,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 6.75
+      },
+      "band_40_0_42_5_broad_hyperthermia": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "per_probe_min": [
+          116.24,
+          111.01,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          96.72,
+          92.36,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 115.47
+      },
+      "band_32_0_33_5_varroa_reproductive_optimum": {
+        "band_c": [
+          32.0,
+          33.5
+        ],
+        "per_probe_min": [
+          0.0,
+          0.0,
+          0.0,
+          39.14,
+          0.0
+        ],
+        "per_probe_pct": [
+          0.0,
+          0.0,
+          0.0,
+          32.56,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      },
+      "below_40_0_sublethal_zone": {
+        "band_c": [
+          -100.0,
+          39.9999
+        ],
+        "per_probe_min": [
+          0.0,
+          9.18,
+          120.19,
+          120.19,
+          120.19
+        ],
+        "per_probe_pct": [
+          0.0,
+          7.64,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      }
+    },
+    "energy_and_hold_duty": {
+      "H_effective_total_h": 0.5713,
+      "E_effective_total_300w_wh": 171.4,
+      "E_heating_contiguous_300w_wh": 34.27,
+      "E_holding_contiguous_300w_wh": 137.12,
+      "E_holding_strict_wn0_300w_wh": 137.09,
+      "hold_share_contiguous_pct": 80.0,
+      "hold_share_strict_wn0_pct": 79.98,
+      "holding_span_strict_min": 120.19,
+      "holding_span_contiguous_min": 120.22,
+      "full_hold_pid_mean_strict_pct": 22.81,
+      "full_hold_pid_mean_contiguous_pct": 22.81,
+      "full_hold_ssr1_strict_pct": 32.65,
+      "full_hold_ssr1_contiguous_pct": 32.64,
+      "late_hold_pid_mean_strict_pct": 22.55,
+      "late_hold_ssr1_strict_pct": 33.27
+    },
+    "gap_after_prev_run_min": 1612.07,
+    "prev_run_id": "Run-1"
+  },
+  {
+    "run_id": "Run-3",
+    "label": "Run 3 — Cond. PI 42.0 °C (Triac)",
+    "controller_type": "Cond. PI (Kp=15, Ki=0.10)",
+    "switch_stage": "Triac",
+    "source_csv": "data/raw_telemetry/Run-3_Triac_20260402_075028.csv",
+    "sha256": "b265efddf5980312358bb1b6960b03cf086bb8135e5de2038c04d14a9733fc99",
+    "records": 8093,
+    "epoch_start_s": 1775105429.246,
+    "epoch_end_s": 1775120391.234,
+    "mean_dt_s": 1.849,
+    "max_dt_s": 1.8541,
+    "gaps_gt_5s": 0,
+    "observed_record_min": 249.37,
+    "initial_ctrl_c": 23.43,
+    "initial_5probe_c": [
+      23.43,
+      23.06,
+      23.18,
+      23.0,
+      23.62
+    ],
+    "first_ctrl_ge_42_min": 10.69,
+    "rise_10_90_min": 6.59,
+    "rise_10_90_interp_min": 6.59,
+    "holding_min": 120.28,
+    "settling_05_min": 24.17,
+    "settling_remaining_hold_min": 106.8,
+    "settling_right_censored_artifact": false,
+    "overall_max_ctrl_c": 43.0,
+    "overall_max_ctrl_time_min": 12.85,
+    "overall_min_ctrl_c": 23.37,
+    "ctrl_max_hold_c": 43.0,
+    "ctrl_min_hold_c": 40.87,
+    "overshoot_c": 1.0,
+    "undershoot_c": 1.13,
+    "late_hold_means_c": [
+      42.015,
+      40.38,
+      37.021,
+      32.278,
+      38.139
+    ],
+    "late_hold_stds_c": [
+      0.037,
+      0.035,
+      0.036,
+      0.033,
+      0.039
+    ],
+    "late_range_5probe_c": 9.737,
+    "late_range_ctrl_wall1to3_c": 9.737,
+    "min_range_hold_c": 9.62,
+    "max_range_hold_c": 13.32,
+    "late_mse_offset_share_pct": 99.995,
+    "band_41_5_42_5_min_per_probe": [
+      110.07,
+      3.05,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "band_simultaneous_5probe_min": 0.0,
+    "ctrl_longest_uninterrupted_band_min": 106.8,
+    "ssr_sampled_transitions_hold": 1293,
+    "ssr_sampled_duty_hold_pct": 32.7,
+    "late_ssr_sampled_duty_pct": 33.33,
+    "late_pid_cmd_mean_pct": 22.78,
+    "H_cmd_h": 0.623,
+    "E_cmd_300w_wh": 186.89,
+    "H_ssr_sampled_h": 0.8153,
+    "E_ssr_sampled_300w_wh": 244.58,
+    "end_state": "DONE",
+    "end_ctrl_c": 25.0,
+    "end_5probe_c": [
+      25.0,
+      24.5,
+      24.56,
+      24.31,
+      25.56
+    ],
+    "exact_12bit": {
+      "initial_ctrl_exact_c": 23.4375,
+      "overall_max_ctrl_exact_c": 43.0,
+      "overall_min_ctrl_exact_c": 23.375,
+      "ctrl_max_hold_exact_c": 43.0,
+      "ctrl_min_hold_exact_c": 40.875,
+      "overshoot_exact_c": 1.0,
+      "overshoot_exact_2dec_c": 1.0,
+      "undershoot_exact_c": 1.125,
+      "undershoot_exact_2dec_c": 1.13,
+      "end_ctrl_exact_c": 25.0,
+      "late_hold_means_exact_c": [
+        42.0165,
+        40.3857,
+        37.0224,
+        32.2798,
+        38.1444
+      ],
+      "late_hold_means_exact_2dec_c": [
+        42.02,
+        40.39,
+        37.02,
+        32.28,
+        38.14
+      ],
+      "late_hold_stds_exact_c": [
+        0.0368,
+        0.0366,
+        0.0358,
+        0.0335,
+        0.0403
+      ],
+      "late_hold_stds_exact_2dec_c": [
+        0.04,
+        0.04,
+        0.04,
+        0.03,
+        0.04
+      ],
+      "late_range_5probe_exact_c": 9.7366,
+      "late_range_5probe_exact_2dec_c": 9.74,
+      "late_truncation_bias_tw_c": {
+        "Control": -0.001379,
+        "Wall 1": -0.005427,
+        "Wall 2": -0.001389,
+        "Wall 3": -0.001358,
+        "Wall 4": -0.005777
+      }
+    },
+    "gum_metrology": {
+      "u_cal_1sigma_c": 0.167,
+      "u_diff_2probe_1sigma_c": 0.236,
+      "u_cal_rect_1sigma_c": 0.289,
+      "u_diff_2probe_rect_1sigma_c": 0.408,
+      "u_quant_12bit_c": 0.018,
+      "u_combined_per_probe_1sigma_c": [
+        0.172,
+        0.172,
+        0.171,
+        0.171,
+        0.172
+      ],
+      "u_combined_ctrl_1sigma_c": 0.172,
+      "u_combined_per_probe_rect_1sigma_c": [
+        0.292,
+        0.292,
+        0.291,
+        0.291,
+        0.292
+      ],
+      "u_combined_ctrl_rect_1sigma_c": 0.292,
+      "late_hold_means_gum_2dec_c": [
+        42.02,
+        40.38,
+        37.02,
+        32.28,
+        38.14
+      ],
+      "late_hold_stds_gum_2dec_c": [
+        0.04,
+        0.04,
+        0.04,
+        0.03,
+        0.04
+      ],
+      "late_range_5probe_gum_2dec_c": 9.74,
+      "quantization_code_occupancy": {
+        "Control": {
+          "n_samples": 487,
+          "distinct_codes": 4,
+          "codes_exact_c": [
+            41.9375,
+            42.0,
+            42.0625,
+            42.125
+          ],
+          "counts": [
+            35,
+            291,
+            159,
+            2
+          ],
+          "dominant_code_exact_c": 42.0,
+          "max_code_share_pct": 59.75,
+          "sample_mean_trunc_bias_c": -0.001376,
+          "time_weighted_trunc_bias_c": -0.001379
+        },
+        "Wall 1": {
+          "n_samples": 487,
+          "distinct_codes": 4,
+          "codes_exact_c": [
+            40.25,
+            40.3125,
+            40.375,
+            40.4375
+          ],
+          "counts": [
+            1,
+            46,
+            309,
+            131
+          ],
+          "dominant_code_exact_c": 40.375,
+          "max_code_share_pct": 63.45,
+          "sample_mean_trunc_bias_c": -0.005426,
+          "time_weighted_trunc_bias_c": -0.005427
+        },
+        "Wall 2": {
+          "n_samples": 487,
+          "distinct_codes": 3,
+          "codes_exact_c": [
+            36.9375,
+            37.0,
+            37.0625
+          ],
+          "counts": [
+            24,
+            265,
+            198
+          ],
+          "dominant_code_exact_c": 37.0,
+          "max_code_share_pct": 54.41,
+          "sample_mean_trunc_bias_c": -0.001386,
+          "time_weighted_trunc_bias_c": -0.001389
+        },
+        "Wall 3": {
+          "n_samples": 487,
+          "distinct_codes": 4,
+          "codes_exact_c": [
+            32.1875,
+            32.25,
+            32.3125,
+            32.375
+          ],
+          "counts": [
+            8,
+            239,
+            239,
+            1
+          ],
+          "dominant_code_exact_c": 32.25,
+          "max_code_share_pct": 49.08,
+          "sample_mean_trunc_bias_c": -0.00136,
+          "time_weighted_trunc_bias_c": -0.001358
+        },
+        "Wall 4": {
+          "n_samples": 487,
+          "distinct_codes": 3,
+          "codes_exact_c": [
+            38.0625,
+            38.125,
+            38.1875
+          ],
+          "counts": [
+            49,
+            238,
+            200
+          ],
+          "dominant_code_exact_c": 38.125,
+          "max_code_share_pct": 48.87,
+          "sample_mean_trunc_bias_c": -0.005775,
+          "time_weighted_trunc_bias_c": -0.005777
+        }
+      }
+    },
+    "mse_decomposition_3way": {
+      "truncated_csv": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.9667,
+        "mse_5probe_mean_c2": 27.3678,
+        "pooled_offset_share_pct": 99.9953,
+        "global_mean_target_deficit_share_pct": 59.441,
+        "pure_inter_probe_spatial_var_share_pct": 40.555,
+        "intra_probe_temporal_var_share_pct": 0.0047,
+        "per_probe_offset_shares_pct": {
+          "Control": 14.303,
+          "Wall 1": 99.953,
+          "Wall 2": 99.995,
+          "Wall 3": 99.999,
+          "Wall 4": 99.99
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 82.848
+      },
+      "exact_12bit": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.9697,
+        "mse_5probe_mean_c2": 27.3474,
+        "pooled_offset_share_pct": 99.9951,
+        "global_mean_target_deficit_share_pct": 59.395,
+        "pure_inter_probe_spatial_var_share_pct": 40.6,
+        "intra_probe_temporal_var_share_pct": 0.0049,
+        "per_probe_offset_shares_pct": {
+          "Control": 16.685,
+          "Wall 1": 99.949,
+          "Wall 2": 99.995,
+          "Wall 3": 99.999,
+          "Wall 4": 99.989
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 83.323
+      }
+    },
+    "multi_band_residence": {
+      "band_41_5_42_5_controller": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "per_probe_min": [
+          110.07,
+          3.05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          91.51,
+          2.54,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 106.8
+      },
+      "band_40_5_41_5_kablau_drone_safe": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "per_probe_min": [
+          6.75,
+          4.84,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          5.61,
+          4.02,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 6.69
+      },
+      "band_40_0_42_5_broad_hyperthermia": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "per_probe_min": [
+          116.45,
+          111.37,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          96.82,
+          92.59,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 115.65
+      },
+      "band_32_0_33_5_varroa_reproductive_optimum": {
+        "band_c": [
+          32.0,
+          33.5
+        ],
+        "per_probe_min": [
+          0.0,
+          0.0,
+          0.0,
+          55.39,
+          0.0
+        ],
+        "per_probe_pct": [
+          0.0,
+          0.0,
+          0.0,
+          46.05,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      },
+      "below_40_0_sublethal_zone": {
+        "band_c": [
+          -100.0,
+          39.9999
+        ],
+        "per_probe_min": [
+          0.0,
+          8.91,
+          120.28,
+          120.28,
+          120.28
+        ],
+        "per_probe_pct": [
+          0.0,
+          7.41,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      }
+    },
+    "energy_and_hold_duty": {
+      "H_effective_total_h": 0.623,
+      "E_effective_total_300w_wh": 186.89,
+      "E_heating_contiguous_300w_wh": 47.45,
+      "E_holding_contiguous_300w_wh": 139.44,
+      "E_holding_strict_wn0_300w_wh": 139.41,
+      "hold_share_contiguous_pct": 74.61,
+      "hold_share_strict_wn0_pct": 74.59,
+      "holding_span_strict_min": 120.28,
+      "holding_span_contiguous_min": 120.31,
+      "full_hold_pid_mean_strict_pct": 23.18,
+      "full_hold_pid_mean_contiguous_pct": 23.18,
+      "full_hold_ssr1_strict_pct": 32.7,
+      "full_hold_ssr1_contiguous_pct": 32.72,
+      "late_hold_pid_mean_strict_pct": 22.78,
+      "late_hold_ssr1_strict_pct": 33.33
+    },
+    "gap_after_prev_run_min": 576.45,
+    "prev_run_id": "Run-2"
+  },
+  {
+    "run_id": "Run-4",
+    "label": "Run 4 — Cond. PI 42.0 °C (SSR)",
+    "controller_type": "Cond. PI (Kp=15, Ki=0.10)",
+    "switch_stage": "SSR",
+    "source_csv": "data/raw_telemetry/Run-4_SSR_20260403_134010.csv",
+    "sha256": "c719a3631d7404a24caf85057950e1d055b6535badb419d9db405d217a9df073",
+    "records": 7828,
+    "epoch_start_s": 1775212811.791,
+    "epoch_end_s": 1775227274.218,
+    "mean_dt_s": 1.8478,
+    "max_dt_s": 2.3578,
+    "gaps_gt_5s": 0,
+    "observed_record_min": 241.04,
+    "initial_ctrl_c": 22.93,
+    "initial_5probe_c": [
+      22.93,
+      22.56,
+      22.68,
+      22.5,
+      23.18
+    ],
+    "first_ctrl_ge_42_min": 10.14,
+    "rise_10_90_min": 6.6,
+    "rise_10_90_interp_min": 6.6,
+    "holding_min": 120.21,
+    "settling_05_min": 23.3,
+    "settling_remaining_hold_min": 107.05,
+    "settling_right_censored_artifact": false,
+    "overall_max_ctrl_c": 43.0,
+    "overall_max_ctrl_time_min": 12.2,
+    "overall_min_ctrl_c": 22.93,
+    "ctrl_max_hold_c": 43.0,
+    "ctrl_min_hold_c": 40.87,
+    "overshoot_c": 1.0,
+    "undershoot_c": 1.13,
+    "late_hold_means_c": [
+      42.0,
+      40.359,
+      36.992,
+      32.261,
+      38.125
+    ],
+    "late_hold_stds_c": [
+      0.078,
+      0.074,
+      0.057,
+      0.056,
+      0.073
+    ],
+    "late_range_5probe_c": 9.739,
+    "late_range_ctrl_wall1to3_c": 9.739,
+    "min_range_hold_c": 9.62,
+    "max_range_hold_c": 13.57,
+    "late_mse_offset_share_pct": 99.983,
+    "band_41_5_42_5_min_per_probe": [
+      110.53,
+      2.9,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "band_simultaneous_5probe_min": 0.0,
+    "ctrl_longest_uninterrupted_band_min": 107.05,
+    "ssr_sampled_transitions_hold": 1289,
+    "ssr_sampled_duty_hold_pct": 32.57,
+    "late_ssr_sampled_duty_pct": 33.33,
+    "late_pid_cmd_mean_pct": 23.71,
+    "H_cmd_h": 0.6072,
+    "E_cmd_300w_wh": 182.16,
+    "H_ssr_sampled_h": 0.8031,
+    "E_ssr_sampled_300w_wh": 240.92,
+    "end_state": "COOLING",
+    "end_ctrl_c": 25.62,
+    "end_5probe_c": [
+      25.62,
+      25.06,
+      25.06,
+      24.75,
+      26.12
+    ],
+    "exact_12bit": {
+      "initial_ctrl_exact_c": 22.9375,
+      "overall_max_ctrl_exact_c": 43.0,
+      "overall_min_ctrl_exact_c": 22.9375,
+      "ctrl_max_hold_exact_c": 43.0,
+      "ctrl_min_hold_exact_c": 40.875,
+      "overshoot_exact_c": 1.0,
+      "overshoot_exact_2dec_c": 1.0,
+      "undershoot_exact_c": 1.125,
+      "undershoot_exact_2dec_c": 1.13,
+      "end_ctrl_exact_c": 25.625,
+      "late_hold_means_exact_c": [
+        42.0039,
+        40.3639,
+        36.9961,
+        32.264,
+        38.1291
+      ],
+      "late_hold_means_exact_2dec_c": [
+        42.0,
+        40.36,
+        37.0,
+        32.26,
+        38.13
+      ],
+      "late_hold_stds_exact_c": [
+        0.0766,
+        0.0767,
+        0.0547,
+        0.0553,
+        0.0748
+      ],
+      "late_hold_stds_exact_2dec_c": [
+        0.08,
+        0.08,
+        0.05,
+        0.06,
+        0.07
+      ],
+      "late_range_5probe_exact_c": 9.7398,
+      "late_range_5probe_exact_2dec_c": 9.74,
+      "late_truncation_bias_tw_c": {
+        "Control": -0.003632,
+        "Wall 1": -0.004537,
+        "Wall 2": -0.003961,
+        "Wall 3": -0.002783,
+        "Wall 4": -0.0043
+      }
+    },
+    "gum_metrology": {
+      "u_cal_1sigma_c": 0.167,
+      "u_diff_2probe_1sigma_c": 0.236,
+      "u_cal_rect_1sigma_c": 0.289,
+      "u_diff_2probe_rect_1sigma_c": 0.408,
+      "u_quant_12bit_c": 0.018,
+      "u_combined_per_probe_1sigma_c": [
+        0.184,
+        0.184,
+        0.176,
+        0.177,
+        0.184
+      ],
+      "u_combined_ctrl_1sigma_c": 0.184,
+      "u_combined_per_probe_rect_1sigma_c": [
+        0.299,
+        0.299,
+        0.294,
+        0.294,
+        0.299
+      ],
+      "u_combined_ctrl_rect_1sigma_c": 0.299,
+      "late_hold_means_gum_2dec_c": [
+        42.0,
+        40.36,
+        36.99,
+        32.26,
+        38.12
+      ],
+      "late_hold_stds_gum_2dec_c": [
+        0.08,
+        0.07,
+        0.06,
+        0.06,
+        0.07
+      ],
+      "late_range_5probe_gum_2dec_c": 9.74,
+      "quantization_code_occupancy": {
+        "Control": {
+          "n_samples": 487,
+          "distinct_codes": 5,
+          "codes_exact_c": [
+            41.875,
+            41.9375,
+            42.0,
+            42.0625,
+            42.125
+          ],
+          "counts": [
+            77,
+            92,
+            70,
+            220,
+            28
+          ],
+          "dominant_code_exact_c": 42.0625,
+          "max_code_share_pct": 45.17,
+          "sample_mean_trunc_bias_c": -0.003624,
+          "time_weighted_trunc_bias_c": -0.003632
+        },
+        "Wall 1": {
+          "n_samples": 487,
+          "distinct_codes": 6,
+          "codes_exact_c": [
+            40.1875,
+            40.25,
+            40.3125,
+            40.375,
+            40.4375,
+            40.5
+          ],
+          "counts": [
+            1,
+            120,
+            49,
+            113,
+            202,
+            2
+          ],
+          "dominant_code_exact_c": 40.4375,
+          "max_code_share_pct": 41.48,
+          "sample_mean_trunc_bias_c": -0.004538,
+          "time_weighted_trunc_bias_c": -0.004537
+        },
+        "Wall 2": {
+          "n_samples": 487,
+          "distinct_codes": 4,
+          "codes_exact_c": [
+            36.875,
+            36.9375,
+            37.0,
+            37.0625
+          ],
+          "counts": [
+            1,
+            199,
+            115,
+            172
+          ],
+          "dominant_code_exact_c": 36.9375,
+          "max_code_share_pct": 40.86,
+          "sample_mean_trunc_bias_c": -0.003958,
+          "time_weighted_trunc_bias_c": -0.003961
+        },
+        "Wall 3": {
+          "n_samples": 487,
+          "distinct_codes": 4,
+          "codes_exact_c": [
+            32.1875,
+            32.25,
+            32.3125,
+            32.375
+          ],
+          "counts": [
+            108,
+            201,
+            137,
+            41
+          ],
+          "dominant_code_exact_c": 32.25,
+          "max_code_share_pct": 41.27,
+          "sample_mean_trunc_bias_c": -0.002787,
+          "time_weighted_trunc_bias_c": -0.002783
+        },
+        "Wall 4": {
+          "n_samples": 487,
+          "distinct_codes": 5,
+          "codes_exact_c": [
+            38.0,
+            38.0625,
+            38.125,
+            38.1875,
+            38.25
+          ],
+          "counts": [
+            54,
+            129,
+            76,
+            185,
+            43
+          ],
+          "dominant_code_exact_c": 38.1875,
+          "max_code_share_pct": 37.99,
+          "sample_mean_trunc_bias_c": -0.004292,
+          "time_weighted_trunc_bias_c": -0.0043
+        }
+      }
+    },
+    "mse_decomposition_3way": {
+      "truncated_csv": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.9476,
+        "mse_5probe_mean_c2": 27.5308,
+        "pooled_offset_share_pct": 99.9831,
+        "global_mean_target_deficit_share_pct": 59.65,
+        "pure_inter_probe_spatial_var_share_pct": 40.333,
+        "intra_probe_temporal_var_share_pct": 0.0169,
+        "per_probe_offset_shares_pct": {
+          "Control": 0.001,
+          "Wall 1": 99.798,
+          "Wall 2": 99.987,
+          "Wall 3": 99.997,
+          "Wall 4": 99.964
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 79.949
+      },
+      "exact_12bit": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.9514,
+        "mse_5probe_mean_c2": 27.5024,
+        "pooled_offset_share_pct": 99.983,
+        "global_mean_target_deficit_share_pct": 59.599,
+        "pure_inter_probe_spatial_var_share_pct": 40.384,
+        "intra_probe_temporal_var_share_pct": 0.017,
+        "per_probe_offset_shares_pct": {
+          "Control": 0.252,
+          "Wall 1": 99.78,
+          "Wall 2": 99.988,
+          "Wall 3": 99.997,
+          "Wall 4": 99.963
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 79.996
+      }
+    },
+    "multi_band_residence": {
+      "band_41_5_42_5_controller": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "per_probe_min": [
+          110.53,
+          2.9,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          91.95,
+          2.41,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 107.05
+      },
+      "band_40_5_41_5_kablau_drone_safe": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "per_probe_min": [
+          6.2,
+          16.36,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          5.15,
+          13.61,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 6.13
+      },
+      "band_40_0_42_5_broad_hyperthermia": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "per_probe_min": [
+          116.33,
+          111.64,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          96.77,
+          92.87,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 115.46
+      },
+      "band_32_0_33_5_varroa_reproductive_optimum": {
+        "band_c": [
+          32.0,
+          33.5
+        ],
+        "per_probe_min": [
+          0.0,
+          0.0,
+          0.0,
+          56.07,
+          0.0
+        ],
+        "per_probe_pct": [
+          0.0,
+          0.0,
+          0.0,
+          46.64,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      },
+      "below_40_0_sublethal_zone": {
+        "band_c": [
+          -100.0,
+          39.9999
+        ],
+        "per_probe_min": [
+          0.0,
+          8.57,
+          120.21,
+          120.21,
+          120.21
+        ],
+        "per_probe_pct": [
+          0.0,
+          7.13,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      }
+    },
+    "energy_and_hold_duty": {
+      "H_effective_total_h": 0.6072,
+      "E_effective_total_300w_wh": 182.16,
+      "E_heating_contiguous_300w_wh": 44.73,
+      "E_holding_contiguous_300w_wh": 137.43,
+      "E_holding_strict_wn0_300w_wh": 137.4,
+      "hold_share_contiguous_pct": 75.45,
+      "hold_share_strict_wn0_pct": 75.43,
+      "holding_span_strict_min": 120.21,
+      "holding_span_contiguous_min": 120.24,
+      "full_hold_pid_mean_strict_pct": 22.86,
+      "full_hold_pid_mean_contiguous_pct": 22.86,
+      "full_hold_ssr1_strict_pct": 32.57,
+      "full_hold_ssr1_contiguous_pct": 32.56,
+      "late_hold_pid_mean_strict_pct": 23.71,
+      "late_hold_ssr1_strict_pct": 33.33
+    },
+    "gap_after_prev_run_min": 1540.34,
+    "prev_run_id": "Run-3"
+  }
+]

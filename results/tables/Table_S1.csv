@@ -1,0 +1,11 @@
+Reference,Category,Heater Architecture & Thermal Regime
+Van Damme & Rendino (1976),(i) Cold-season warmer,Overwintering hive warmer (US3994034A): sub-brood plenum resistance wire (~4.4 °C cluster support)
+Oskin & Ovsyannikov (2020); Çakmak et al. (2023),(i) Cold-season warmer,Cold-season supplemental internal/bottom electrical hive heaters (continuum heat-transfer modeling; weak-colony thermal support)
+Zhou & Wang (2022),(i) Cold-season warmer,Overwintering hive warmer (CN115302913A): molded thermoplastic-foam walls with internal cable channels
+Porporato et al. (2022),(ii) In-comb conductive,"Conductive in-comb hyperthermia (Bee Ethic): wired heated comb foundations (42 °C, 90 min)"
+"Barmak et al. (2023, 2024)",(ii) In-comb conductive,"Beeswax-coated hexagonal robotic comb frames: 64 TMP117 sensors + 10 printed-circuit heaters/frame (STM32F405, 10 s feedback loop, 33–36 °C broodnest range; hard-coded 47 °C thermal limit)"
+Sandrock et al. (2024),(ii) In-comb conductive,"Conductive in-comb hyperthermia (Vatorex): interval comb-foundation heating (42.5 °C, 150 min cycle)"
+Goras et al. (2015),(iii) Convective / chamber / in-hive,"Thermovar forced-air chamber: 42.3–46.5 °C final temperatures (47.8–53.4 °C peaks overall); ≥240 min runs (42.5–45.0 °C final, 49.8–52.8 °C peaks) killed 6–50% of sealed larvae"
+Bičík et al. (2016),(iii) Convective / chamber / in-hive,"Thermosolar glazed solar hive: 40–47 °C (40 °C lower-sensor onset threshold, 47 °C upper-bar limit; 150 min exposure)"
+Kablau et al. (2020a),(iii) Convective / chamber / in-hive,"Memmert IPP 500 humidified brood incubator (41–45 °C, 70–90% relative humidity; 100% drone-brood mortality at 43–45 °C)"
+Kablau et al. (2020b),(iii) Convective / chamber / in-hive,Varroa Kill II central heating unit inside hive (43.7 °C for 108 min; brood ages 1–13 d)

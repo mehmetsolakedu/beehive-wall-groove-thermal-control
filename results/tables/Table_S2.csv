@@ -1,0 +1,5 @@
+Run ID,Stage,Late u_cmd (%),Late u_actual (%),Late Switch-ON (%),Full-Hold u_cmd / u_actual (%),Full-Hold Switch-ON (%),E_cmd / E_actual (Wh)
+Run 1,SSR,22.48,21.23,33.33,23.34 / 22.57,32.44,184.23 / 179.14
+Run 2,Triac,22.55,21.66,33.27,22.81 / 22.25,32.64,171.40 / 167.57
+Run 3,Triac,22.78,21.51,33.33,23.18 / 22.36,32.72,186.89 / 181.54
+Run 4,SSR,23.71,22.80,33.33,22.86 / 22.14,32.56,182.16 / 177.37

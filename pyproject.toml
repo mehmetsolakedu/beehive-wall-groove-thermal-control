@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beehive-wall-groove-thermal-control"
+version = "1.0.2"
+description = "Multipoint DS18B20 telemetry, GUM metrology, SSR versus Triac PI control analysis, cascaded two-node RC grey-box system identification, steady-state output-controllability bounds, and occupied-colony scaling for embedded wall-groove resistance heating in an unoccupied wooden Langstroth beehive."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Mehmet Solak", email = "mehmetsolak@siirt.edu.tr" },
+  { name = "Mustafa Kibar" },
+]
+keywords = [
+  "precision-apiculture",
+  "varroa-destructor",
+  "beehive-hyperthermia",
+  "proportional-integral-control",
+  "ssr-triac-switching",
+  "grey-box-identification",
+  "stm32f446re",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: C",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+]
+
+[project.urls]
+Repository = "https://github.com/mehmetsolakedu/beehive-wall-groove-thermal-control"
+Issues = "https://github.com/mehmetsolakedu/beehive-wall-groove-thermal-control/issues"
+
+[project.scripts]
+beehive-thermal = "beehive_thermal.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

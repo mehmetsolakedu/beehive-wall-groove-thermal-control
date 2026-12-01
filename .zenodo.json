@@ -1,0 +1,31 @@
+{
+  "title": "beehive-wall-groove-thermal-control: Embedded Wall-Groove Resistance Heating in an Unoccupied Wooden Beehive: SSR Versus Triac PI Control, Multipoint Thermal Dynamics, and Grey-Box System Identification",
+  "version": "1.0.2",
+  "upload_type": "software",
+  "publication_date": "2026-11-30",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Solak, Mehmet",
+      "affiliation": "Department of Biosystems Engineering, Faculty of Agriculture, Siirt University, 56100 Siirt, Türkiye"
+    },
+    {
+      "name": "Kibar, Mustafa",
+      "affiliation": "Department of Animal Science, Faculty of Agriculture, Siirt University, 56100 Siirt, Türkiye"
+    }
+  ],
+  "keywords": [
+    "precision apiculture",
+    "Varroa destructor",
+    "hyperthermia",
+    "proportional-integral control",
+    "solid-state relay",
+    "triac",
+    "grey-box system identification",
+    "STM32F446RE",
+    "DS18B20"
+  ],
+  "description": "Reproducibility Python library, SHA-256-verified five-probe DS18B20 hardware telemetry logs (six 2 h 42.0 °C Varroa hyperthermia runs), STM32F446RE C firmware sources, JCGM 100:2008 (GUM) measurement uncertainty budgets, SSR versus discrete optocoupler-triac engineering comparison, cascaded two-node RC grey-box system identification, steady-state single-input output-controllability bounds, enclosure conductance and occupied-colony thermodynamic/psychrometric scaling analyses, and canonical CSV tables accompanying 'Embedded Wall-Groove Resistance Heating in an Unoccupied Wooden Beehive: SSR Versus Triac PI Control, Multipoint Thermal Dynamics, and Grey-Box System Identification'. Software and firmware are licensed under the MIT License (LICENSE); experimental telemetry data under data/ are licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0, LICENSE-DATA).",
+  "notes": "Supported by the Siirt University Scientific Research Projects Coordination Unit (Project No. 2025-SİÜZİR-029). First and corresponding author: Mehmet Solak (mehmetsolak@siirt.edu.tr). Dual-licensed: MIT for software/firmware (LICENSE) and CC-BY-4.0 for experimental telemetry data (LICENSE-DATA)."
+}

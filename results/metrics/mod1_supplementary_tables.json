@@ -1,0 +1,1370 @@
+{
+  "truncation_and_gum_metrology_summary": {
+    "theoretical_uniform_c_trunc_bias_c": -0.0037499999999999895,
+    "per_code_c_trunc_bias_range_c": [
+      -0.007500000000000007,
+      0.0
+    ],
+    "observed_late_hold_trunc_bias_range_c": [
+      -0.0058,
+      -0.0014
+    ],
+    "ds18b20_datasheet_citation": "Maxim Integrated / Analog Devices DS18B20 (19-7487, Rev 6, 7/19), p. 2, DC Electrical Characteristics, Note 3: 'See typical performance curve in Figure 1. Thermometer Error limits are 3-sigma values.'",
+    "jcgm_rectangular_citation": "JCGM 100:2008 §4.3.7, Eq. (7), p. 13: u(x) = a / sqrt(3) for symmetric bounds +-a.",
+    "u_cal_1sigma_c": 0.167,
+    "u_diff_2probe_1sigma_c": 0.236,
+    "u_cal_rect_1sigma_c": 0.289,
+    "u_diff_2probe_rect_1sigma_c": 0.408,
+    "u_quant_12bit_c": 0.018,
+    "pi_runs_u_combined_ctrl_range_c": [
+      0.172,
+      0.184
+    ],
+    "pi_runs_u_combined_ctrl_rect_range_c": [
+      0.292,
+      0.299
+    ],
+    "wall_probe_seating_uncertainty_budget": {
+      "basis": "Empirical late-hold Wall 4 inter-run variation across unsealed friction-fit bores (BB-050, BB-025, Run-1..Run-4)",
+      "observed_wall4_late_hold_means_c": {
+        "BB-050": 36.18,
+        "BB-025": 36.13,
+        "Run-1": 31.15,
+        "Run-2": 38.11,
+        "Run-3": 38.14,
+        "Run-4": 38.12
+      },
+      "observed_wall4_min_c": 31.15,
+      "observed_wall4_max_c": 38.14,
+      "observed_wall4_range_c": 6.99,
+      "rectangular_half_width_a_seat_c": 3.495,
+      "u_seating_rect_1sigma_c": 2.018,
+      "u_wall_combined_with_3sigma_elec_1sigma_c": 2.025,
+      "u_wall_combined_with_rect_elec_1sigma_c": 2.038
+    },
+    "pi_runs_ctrl_quantization_locking": {
+      "Run-1": {
+        "n_samples": 487,
+        "distinct_codes": 4,
+        "codes_exact_c": [
+          41.9375,
+          42.0,
+          42.0625,
+          42.125
+        ],
+        "counts": [
+          73,
+          229,
+          182,
+          3
+        ],
+        "dominant_code_exact_c": 42.0,
+        "max_code_share_pct": 47.02,
+        "sample_mean_trunc_bias_c": -0.002089,
+        "time_weighted_trunc_bias_c": -0.002094
+      },
+      "Run-2": {
+        "n_samples": 488,
+        "distinct_codes": 5,
+        "codes_exact_c": [
+          41.875,
+          41.9375,
+          42.0,
+          42.0625,
+          42.125
+        ],
+        "counts": [
+          4,
+          134,
+          140,
+          183,
+          27
+        ],
+        "dominant_code_exact_c": 42.0625,
+        "max_code_share_pct": 37.5,
+        "sample_mean_trunc_bias_c": -0.003315,
+        "time_weighted_trunc_bias_c": -0.003321
+      },
+      "Run-3": {
+        "n_samples": 487,
+        "distinct_codes": 4,
+        "codes_exact_c": [
+          41.9375,
+          42.0,
+          42.0625,
+          42.125
+        ],
+        "counts": [
+          35,
+          291,
+          159,
+          2
+        ],
+        "dominant_code_exact_c": 42.0,
+        "max_code_share_pct": 59.75,
+        "sample_mean_trunc_bias_c": -0.001376,
+        "time_weighted_trunc_bias_c": -0.001379
+      },
+      "Run-4": {
+        "n_samples": 487,
+        "distinct_codes": 5,
+        "codes_exact_c": [
+          41.875,
+          41.9375,
+          42.0,
+          42.0625,
+          42.125
+        ],
+        "counts": [
+          77,
+          92,
+          70,
+          220,
+          28
+        ],
+        "dominant_code_exact_c": 42.0625,
+        "max_code_share_pct": 45.17,
+        "sample_mean_trunc_bias_c": -0.003624,
+        "time_weighted_trunc_bias_c": -0.003632
+      }
+    },
+    "overshoot_undershoot_exact_vs_truncated": {
+      "BB-050": {
+        "overshoot_trunc_c": 2.12,
+        "overshoot_exact_c": 2.125,
+        "overshoot_exact_2dec_c": 2.13,
+        "undershoot_trunc_c": 0.82,
+        "undershoot_exact_c": 0.8125,
+        "undershoot_exact_2dec_c": 0.81
+      },
+      "BB-025": {
+        "overshoot_trunc_c": 2.25,
+        "overshoot_exact_c": 2.25,
+        "overshoot_exact_2dec_c": 2.25,
+        "undershoot_trunc_c": 0.5,
+        "undershoot_exact_c": 0.5,
+        "undershoot_exact_2dec_c": 0.5
+      },
+      "Run-1": {
+        "overshoot_trunc_c": 1.06,
+        "overshoot_exact_c": 1.0625,
+        "overshoot_exact_2dec_c": 1.06,
+        "undershoot_trunc_c": 1.13,
+        "undershoot_exact_c": 1.125,
+        "undershoot_exact_2dec_c": 1.13
+      },
+      "Run-2": {
+        "overshoot_trunc_c": 1.06,
+        "overshoot_exact_c": 1.0625,
+        "overshoot_exact_2dec_c": 1.06,
+        "undershoot_trunc_c": 1.19,
+        "undershoot_exact_c": 1.1875,
+        "undershoot_exact_2dec_c": 1.19
+      },
+      "Run-3": {
+        "overshoot_trunc_c": 1.0,
+        "overshoot_exact_c": 1.0,
+        "overshoot_exact_2dec_c": 1.0,
+        "undershoot_trunc_c": 1.13,
+        "undershoot_exact_c": 1.125,
+        "undershoot_exact_2dec_c": 1.13
+      },
+      "Run-4": {
+        "overshoot_trunc_c": 1.0,
+        "overshoot_exact_c": 1.0,
+        "overshoot_exact_2dec_c": 1.0,
+        "undershoot_trunc_c": 1.13,
+        "undershoot_exact_c": 1.125,
+        "undershoot_exact_2dec_c": 1.13
+      }
+    }
+  },
+  "mse_3way_summary": {
+    "BB-050": {
+      "truncated_csv": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 38.0198,
+        "mse_5probe_mean_c2": 29.3376,
+        "pooled_offset_share_pct": 98.7764,
+        "global_mean_target_deficit_share_pct": 54.0,
+        "pure_inter_probe_spatial_var_share_pct": 44.776,
+        "intra_probe_temporal_var_share_pct": 1.2236,
+        "per_probe_offset_shares_pct": {
+          "Control": 55.181,
+          "Wall 1": 51.171,
+          "Wall 2": 99.356,
+          "Wall 3": 99.951,
+          "Wall 4": 98.708
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 80.873
+      },
+      "exact_12bit": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 38.0233,
+        "mse_5probe_mean_c2": 29.3114,
+        "pooled_offset_share_pct": 98.7762,
+        "global_mean_target_deficit_share_pct": 53.951,
+        "pure_inter_probe_spatial_var_share_pct": 44.825,
+        "intra_probe_temporal_var_share_pct": 1.2238,
+        "per_probe_offset_shares_pct": {
+          "Control": 55.427,
+          "Wall 1": 50.979,
+          "Wall 2": 99.358,
+          "Wall 3": 99.95,
+          "Wall 4": 98.708
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 80.885
+      }
+    },
+    "BB-025": {
+      "truncated_csv": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.8032,
+        "mse_5probe_mean_c2": 29.626,
+        "pooled_offset_share_pct": 99.4979,
+        "global_mean_target_deficit_share_pct": 59.453,
+        "pure_inter_probe_spatial_var_share_pct": 40.045,
+        "intra_probe_temporal_var_share_pct": 0.5021,
+        "per_probe_offset_shares_pct": {
+          "Control": 42.974,
+          "Wall 1": 84.544,
+          "Wall 2": 99.768,
+          "Wall 3": 99.99,
+          "Wall 4": 99.516
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 85.358
+      },
+      "exact_12bit": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.8069,
+        "mse_5probe_mean_c2": 29.5969,
+        "pooled_offset_share_pct": 99.4964,
+        "global_mean_target_deficit_share_pct": 59.406,
+        "pure_inter_probe_spatial_var_share_pct": 40.09,
+        "intra_probe_temporal_var_share_pct": 0.5036,
+        "per_probe_offset_shares_pct": {
+          "Control": 43.459,
+          "Wall 1": 84.447,
+          "Wall 2": 99.767,
+          "Wall 3": 99.99,
+          "Wall 4": 99.514
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 85.435
+      }
+    },
+    "Run-1": {
+      "truncated_csv": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 36.5848,
+        "mse_5probe_mean_c2": 47.6235,
+        "pooled_offset_share_pct": 99.9938,
+        "global_mean_target_deficit_share_pct": 61.576,
+        "pure_inter_probe_spatial_var_share_pct": 38.418,
+        "intra_probe_temporal_var_share_pct": 0.0062,
+        "per_probe_offset_shares_pct": {
+          "Control": 7.42,
+          "Wall 1": 99.865,
+          "Wall 2": 99.991,
+          "Wall 3": 99.997,
+          "Wall 4": 99.996
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 81.454
+      },
+      "exact_12bit": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 36.5886,
+        "mse_5probe_mean_c2": 47.5768,
+        "pooled_offset_share_pct": 99.9939,
+        "global_mean_target_deficit_share_pct": 61.55,
+        "pure_inter_probe_spatial_var_share_pct": 38.444,
+        "intra_probe_temporal_var_share_pct": 0.0061,
+        "per_probe_offset_shares_pct": {
+          "Control": 10.195,
+          "Wall 1": 99.867,
+          "Wall 2": 99.992,
+          "Wall 3": 99.997,
+          "Wall 4": 99.996
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 82.009
+      }
+    },
+    "Run-2": {
+      "truncated_csv": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.9281,
+        "mse_5probe_mean_c2": 27.9051,
+        "pooled_offset_share_pct": 99.9868,
+        "global_mean_target_deficit_share_pct": 59.418,
+        "pure_inter_probe_spatial_var_share_pct": 40.569,
+        "intra_probe_temporal_var_share_pct": 0.0132,
+        "per_probe_offset_shares_pct": {
+          "Control": 2.17,
+          "Wall 1": 99.802,
+          "Wall 2": 99.989,
+          "Wall 3": 99.997,
+          "Wall 4": 99.976
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 80.387
+      },
+      "exact_12bit": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.932,
+        "mse_5probe_mean_c2": 27.8728,
+        "pooled_offset_share_pct": 99.9868,
+        "global_mean_target_deficit_share_pct": 59.373,
+        "pure_inter_probe_spatial_var_share_pct": 40.614,
+        "intra_probe_temporal_var_share_pct": 0.0132,
+        "per_probe_offset_shares_pct": {
+          "Control": 4.211,
+          "Wall 1": 99.791,
+          "Wall 2": 99.989,
+          "Wall 3": 99.997,
+          "Wall 4": 99.974
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 80.792
+      }
+    },
+    "Run-3": {
+      "truncated_csv": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.9667,
+        "mse_5probe_mean_c2": 27.3678,
+        "pooled_offset_share_pct": 99.9953,
+        "global_mean_target_deficit_share_pct": 59.441,
+        "pure_inter_probe_spatial_var_share_pct": 40.555,
+        "intra_probe_temporal_var_share_pct": 0.0047,
+        "per_probe_offset_shares_pct": {
+          "Control": 14.303,
+          "Wall 1": 99.953,
+          "Wall 2": 99.995,
+          "Wall 3": 99.999,
+          "Wall 4": 99.99
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 82.848
+      },
+      "exact_12bit": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.9697,
+        "mse_5probe_mean_c2": 27.3474,
+        "pooled_offset_share_pct": 99.9951,
+        "global_mean_target_deficit_share_pct": 59.395,
+        "pure_inter_probe_spatial_var_share_pct": 40.6,
+        "intra_probe_temporal_var_share_pct": 0.0049,
+        "per_probe_offset_shares_pct": {
+          "Control": 16.685,
+          "Wall 1": 99.949,
+          "Wall 2": 99.995,
+          "Wall 3": 99.999,
+          "Wall 4": 99.989
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 83.323
+      }
+    },
+    "Run-4": {
+      "truncated_csv": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.9476,
+        "mse_5probe_mean_c2": 27.5308,
+        "pooled_offset_share_pct": 99.9831,
+        "global_mean_target_deficit_share_pct": 59.65,
+        "pure_inter_probe_spatial_var_share_pct": 40.333,
+        "intra_probe_temporal_var_share_pct": 0.0169,
+        "per_probe_offset_shares_pct": {
+          "Control": 0.001,
+          "Wall 1": 99.798,
+          "Wall 2": 99.987,
+          "Wall 3": 99.997,
+          "Wall 4": 99.964
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 79.949
+      },
+      "exact_12bit": {
+        "target_c": 42.0,
+        "spatial_grand_mean_c": 37.9514,
+        "mse_5probe_mean_c2": 27.5024,
+        "pooled_offset_share_pct": 99.983,
+        "global_mean_target_deficit_share_pct": 59.599,
+        "pure_inter_probe_spatial_var_share_pct": 40.384,
+        "intra_probe_temporal_var_share_pct": 0.017,
+        "per_probe_offset_shares_pct": {
+          "Control": 0.252,
+          "Wall 1": 99.78,
+          "Wall 2": 99.988,
+          "Wall 3": 99.997,
+          "Wall 4": 99.963
+        },
+        "unweighted_mean_of_probe_offset_shares_pct": 79.996
+      }
+    }
+  },
+  "multi_band_summary": {
+    "BB-050": {
+      "band_41_5_42_5_controller": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "per_probe_min": [
+          39.79,
+          39.11,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          33.11,
+          32.55,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 2.28
+      },
+      "band_40_5_41_5_kablau_drone_safe": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "per_probe_min": [
+          16.27,
+          37.51,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          13.54,
+          31.22,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 1.57
+      },
+      "band_40_0_42_5_broad_hyperthermia": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "per_probe_min": [
+          53.29,
+          89.78,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          44.35,
+          74.72,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 4.52
+      },
+      "band_32_0_33_5_varroa_reproductive_optimum": {
+        "band_c": [
+          32.0,
+          33.5
+        ],
+        "per_probe_min": [
+          0.0,
+          0.0,
+          0.0,
+          68.02,
+          2.03
+        ],
+        "per_probe_pct": [
+          0.0,
+          0.0,
+          0.0,
+          56.6,
+          1.69
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      },
+      "below_40_0_sublethal_zone": {
+        "band_c": [
+          -100.0,
+          39.9999
+        ],
+        "per_probe_min": [
+          0.0,
+          26.72,
+          120.16,
+          120.16,
+          120.16
+        ],
+        "per_probe_pct": [
+          0.0,
+          22.24,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      }
+    },
+    "BB-025": {
+      "band_41_5_42_5_controller": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "per_probe_min": [
+          60.59,
+          4.18,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          50.41,
+          3.48,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 4.15
+      },
+      "band_40_5_41_5_kablau_drone_safe": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "per_probe_min": [
+          0.18,
+          69.14,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          0.15,
+          57.52,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.06
+      },
+      "band_40_0_42_5_broad_hyperthermia": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "per_probe_min": [
+          60.59,
+          95.13,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          50.41,
+          79.14,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 4.15
+      },
+      "band_32_0_33_5_varroa_reproductive_optimum": {
+        "band_c": [
+          32.0,
+          33.5
+        ],
+        "per_probe_min": [
+          0.0,
+          0.0,
+          0.0,
+          89.81,
+          0.0
+        ],
+        "per_probe_pct": [
+          0.0,
+          0.0,
+          0.0,
+          74.72,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      },
+      "below_40_0_sublethal_zone": {
+        "band_c": [
+          -100.0,
+          39.9999
+        ],
+        "per_probe_min": [
+          0.0,
+          21.53,
+          120.2,
+          120.2,
+          120.2
+        ],
+        "per_probe_pct": [
+          0.0,
+          17.91,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      }
+    },
+    "Run-1": {
+      "band_41_5_42_5_controller": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "per_probe_min": [
+          110.09,
+          3.39,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          91.57,
+          2.82,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 106.88
+      },
+      "band_40_5_41_5_kablau_drone_safe": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "per_probe_min": [
+          6.22,
+          15.5,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          5.18,
+          12.89,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 6.13
+      },
+      "band_40_0_42_5_broad_hyperthermia": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "per_probe_min": [
+          115.91,
+          112.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          96.41,
+          93.29,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 115.11
+      },
+      "band_32_0_33_5_varroa_reproductive_optimum": {
+        "band_c": [
+          32.0,
+          33.5
+        ],
+        "per_probe_min": [
+          0.0,
+          0.0,
+          0.0,
+          53.73,
+          0.0
+        ],
+        "per_probe_pct": [
+          0.0,
+          0.0,
+          0.0,
+          44.7,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      },
+      "below_40_0_sublethal_zone": {
+        "band_c": [
+          -100.0,
+          39.9999
+        ],
+        "per_probe_min": [
+          0.0,
+          8.07,
+          120.22,
+          120.22,
+          120.22
+        ],
+        "per_probe_pct": [
+          0.0,
+          6.71,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      }
+    },
+    "Run-2": {
+      "band_41_5_42_5_controller": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "per_probe_min": [
+          109.9,
+          3.05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          91.44,
+          2.54,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 106.79
+      },
+      "band_40_5_41_5_kablau_drone_safe": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "per_probe_min": [
+          6.75,
+          10.26,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          5.61,
+          8.53,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 6.75
+      },
+      "band_40_0_42_5_broad_hyperthermia": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "per_probe_min": [
+          116.24,
+          111.01,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          96.72,
+          92.36,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 115.47
+      },
+      "band_32_0_33_5_varroa_reproductive_optimum": {
+        "band_c": [
+          32.0,
+          33.5
+        ],
+        "per_probe_min": [
+          0.0,
+          0.0,
+          0.0,
+          39.14,
+          0.0
+        ],
+        "per_probe_pct": [
+          0.0,
+          0.0,
+          0.0,
+          32.56,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      },
+      "below_40_0_sublethal_zone": {
+        "band_c": [
+          -100.0,
+          39.9999
+        ],
+        "per_probe_min": [
+          0.0,
+          9.18,
+          120.19,
+          120.19,
+          120.19
+        ],
+        "per_probe_pct": [
+          0.0,
+          7.64,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      }
+    },
+    "Run-3": {
+      "band_41_5_42_5_controller": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "per_probe_min": [
+          110.07,
+          3.05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          91.51,
+          2.54,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 106.8
+      },
+      "band_40_5_41_5_kablau_drone_safe": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "per_probe_min": [
+          6.75,
+          4.84,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          5.61,
+          4.02,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 6.69
+      },
+      "band_40_0_42_5_broad_hyperthermia": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "per_probe_min": [
+          116.45,
+          111.37,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          96.82,
+          92.59,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 115.65
+      },
+      "band_32_0_33_5_varroa_reproductive_optimum": {
+        "band_c": [
+          32.0,
+          33.5
+        ],
+        "per_probe_min": [
+          0.0,
+          0.0,
+          0.0,
+          55.39,
+          0.0
+        ],
+        "per_probe_pct": [
+          0.0,
+          0.0,
+          0.0,
+          46.05,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      },
+      "below_40_0_sublethal_zone": {
+        "band_c": [
+          -100.0,
+          39.9999
+        ],
+        "per_probe_min": [
+          0.0,
+          8.91,
+          120.28,
+          120.28,
+          120.28
+        ],
+        "per_probe_pct": [
+          0.0,
+          7.41,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      }
+    },
+    "Run-4": {
+      "band_41_5_42_5_controller": {
+        "band_c": [
+          41.5,
+          42.5
+        ],
+        "per_probe_min": [
+          110.53,
+          2.9,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          91.95,
+          2.41,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 107.05
+      },
+      "band_40_5_41_5_kablau_drone_safe": {
+        "band_c": [
+          40.5,
+          41.5
+        ],
+        "per_probe_min": [
+          6.2,
+          16.36,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          5.15,
+          13.61,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 6.13
+      },
+      "band_40_0_42_5_broad_hyperthermia": {
+        "band_c": [
+          40.0,
+          42.5
+        ],
+        "per_probe_min": [
+          116.33,
+          111.64,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_probe_pct": [
+          96.77,
+          92.87,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 115.46
+      },
+      "band_32_0_33_5_varroa_reproductive_optimum": {
+        "band_c": [
+          32.0,
+          33.5
+        ],
+        "per_probe_min": [
+          0.0,
+          0.0,
+          0.0,
+          56.07,
+          0.0
+        ],
+        "per_probe_pct": [
+          0.0,
+          0.0,
+          0.0,
+          46.64,
+          0.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      },
+      "below_40_0_sublethal_zone": {
+        "band_c": [
+          -100.0,
+          39.9999
+        ],
+        "per_probe_min": [
+          0.0,
+          8.57,
+          120.21,
+          120.21,
+          120.21
+        ],
+        "per_probe_pct": [
+          0.0,
+          7.13,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "simultaneous_5probe_min": 0.0,
+        "ctrl_longest_contiguous_min": 0.0
+      }
+    }
+  },
+  "table_5_energy_partition": {
+    "BB-050": {
+      "H_effective_total_h": 0.6221,
+      "E_effective_total_300w_wh": 186.62,
+      "E_heating_contiguous_300w_wh": 45.33,
+      "E_holding_contiguous_300w_wh": 141.29,
+      "E_holding_strict_wn0_300w_wh": 141.29,
+      "hold_share_contiguous_pct": 75.71,
+      "hold_share_strict_wn0_pct": 75.71,
+      "holding_span_strict_min": 120.16,
+      "holding_span_contiguous_min": 120.19,
+      "full_hold_pid_mean_strict_pct": null,
+      "full_hold_pid_mean_contiguous_pct": null,
+      "full_hold_ssr1_strict_pct": 23.52,
+      "full_hold_ssr1_contiguous_pct": 23.51,
+      "late_hold_pid_mean_strict_pct": null,
+      "late_hold_ssr1_strict_pct": 17.24
+    },
+    "BB-025": {
+      "H_effective_total_h": 0.5648,
+      "E_effective_total_300w_wh": 169.44,
+      "E_heating_contiguous_300w_wh": 39.49,
+      "E_holding_contiguous_300w_wh": 129.94,
+      "E_holding_strict_wn0_300w_wh": 129.94,
+      "hold_share_contiguous_pct": 76.69,
+      "hold_share_strict_wn0_pct": 76.69,
+      "holding_span_strict_min": 120.2,
+      "holding_span_contiguous_min": 120.23,
+      "full_hold_pid_mean_strict_pct": null,
+      "full_hold_pid_mean_contiguous_pct": null,
+      "full_hold_ssr1_strict_pct": 21.62,
+      "full_hold_ssr1_contiguous_pct": 21.62,
+      "late_hold_pid_mean_strict_pct": null,
+      "late_hold_ssr1_strict_pct": 22.18
+    },
+    "Run-1": {
+      "H_effective_total_h": 0.6141,
+      "E_effective_total_300w_wh": 184.23,
+      "E_heating_contiguous_300w_wh": 43.88,
+      "E_holding_contiguous_300w_wh": 140.35,
+      "E_holding_strict_wn0_300w_wh": 140.32,
+      "hold_share_contiguous_pct": 76.18,
+      "hold_share_strict_wn0_pct": 76.16,
+      "holding_span_strict_min": 120.22,
+      "holding_span_contiguous_min": 120.25,
+      "full_hold_pid_mean_strict_pct": 23.34,
+      "full_hold_pid_mean_contiguous_pct": 23.34,
+      "full_hold_ssr1_strict_pct": 32.42,
+      "full_hold_ssr1_contiguous_pct": 32.44,
+      "late_hold_pid_mean_strict_pct": 22.48,
+      "late_hold_ssr1_strict_pct": 33.33
+    },
+    "Run-2": {
+      "H_effective_total_h": 0.5713,
+      "E_effective_total_300w_wh": 171.4,
+      "E_heating_contiguous_300w_wh": 34.27,
+      "E_holding_contiguous_300w_wh": 137.12,
+      "E_holding_strict_wn0_300w_wh": 137.09,
+      "hold_share_contiguous_pct": 80.0,
+      "hold_share_strict_wn0_pct": 79.98,
+      "holding_span_strict_min": 120.19,
+      "holding_span_contiguous_min": 120.22,
+      "full_hold_pid_mean_strict_pct": 22.81,
+      "full_hold_pid_mean_contiguous_pct": 22.81,
+      "full_hold_ssr1_strict_pct": 32.65,
+      "full_hold_ssr1_contiguous_pct": 32.64,
+      "late_hold_pid_mean_strict_pct": 22.55,
+      "late_hold_ssr1_strict_pct": 33.27
+    },
+    "Run-3": {
+      "H_effective_total_h": 0.623,
+      "E_effective_total_300w_wh": 186.89,
+      "E_heating_contiguous_300w_wh": 47.45,
+      "E_holding_contiguous_300w_wh": 139.44,
+      "E_holding_strict_wn0_300w_wh": 139.41,
+      "hold_share_contiguous_pct": 74.61,
+      "hold_share_strict_wn0_pct": 74.59,
+      "holding_span_strict_min": 120.28,
+      "holding_span_contiguous_min": 120.31,
+      "full_hold_pid_mean_strict_pct": 23.18,
+      "full_hold_pid_mean_contiguous_pct": 23.18,
+      "full_hold_ssr1_strict_pct": 32.7,
+      "full_hold_ssr1_contiguous_pct": 32.72,
+      "late_hold_pid_mean_strict_pct": 22.78,
+      "late_hold_ssr1_strict_pct": 33.33
+    },
+    "Run-4": {
+      "H_effective_total_h": 0.6072,
+      "E_effective_total_300w_wh": 182.16,
+      "E_heating_contiguous_300w_wh": 44.73,
+      "E_holding_contiguous_300w_wh": 137.43,
+      "E_holding_strict_wn0_300w_wh": 137.4,
+      "hold_share_contiguous_pct": 75.45,
+      "hold_share_strict_wn0_pct": 75.43,
+      "holding_span_strict_min": 120.21,
+      "holding_span_contiguous_min": 120.24,
+      "full_hold_pid_mean_strict_pct": 22.86,
+      "full_hold_pid_mean_contiguous_pct": 22.86,
+      "full_hold_ssr1_strict_pct": 32.57,
+      "full_hold_ssr1_contiguous_pct": 32.56,
+      "late_hold_pid_mean_strict_pct": 23.71,
+      "late_hold_ssr1_strict_pct": 33.33
+    }
+  },
+  "enclosure_geometry_summary": {
+    "geometry_basis": "Verified as-built inner cavity 455 x 385 x 260 mm, 25 mm Scots pine wall thickness",
+    "inner_length_mm": 455.0,
+    "inner_width_mm": 385.0,
+    "inner_height_mm": 260.0,
+    "wall_thickness_mm": 25.0,
+    "inner_perimeter_m": 1.68,
+    "V_primary_inner_L": 45.5455,
+    "V_wood_shell_m3": 0.01157,
+    "C_air_J_per_K": 53.1,
+    "C_wall_kJ_per_K": 9.26,
+    "active_cable_length_300w_m": 6.0,
+    "linear_power_density_w_per_m": 50.0,
+    "grooved_wall_ref_area_m2": 0.4368,
+    "nominal_wall_flux_w_per_m2": 686.81,
+    "cable_courses_at_full_inner_perimeter": 3.57,
+    "four_full_courses_required_length_m": 6.72,
+    "cable_length_per_course_if_4_courses_m": 1.5,
+    "wall_groove_profile_mm": 7.5,
+    "control_probe_nominal_drop_below_lid_mm": 150.0,
+    "control_probe_nominal_height_above_floor_mm": 110.0,
+    "per_run_volumetric_energy": {
+      "BB-050": {
+        "E_cmd_wh": 186.62,
+        "vol_A_wh_per_L": 4.1,
+        "vol_A_MJ_per_m3": 14.75
+      },
+      "BB-025": {
+        "E_cmd_wh": 169.44,
+        "vol_A_wh_per_L": 3.72,
+        "vol_A_MJ_per_m3": 13.39
+      },
+      "Run-1": {
+        "E_cmd_wh": 184.23,
+        "vol_A_wh_per_L": 4.04,
+        "vol_A_MJ_per_m3": 14.56
+      },
+      "Run-2": {
+        "E_cmd_wh": 171.4,
+        "vol_A_wh_per_L": 3.76,
+        "vol_A_MJ_per_m3": 13.55
+      },
+      "Run-3": {
+        "E_cmd_wh": 186.89,
+        "vol_A_wh_per_L": 4.1,
+        "vol_A_MJ_per_m3": 14.77
+      },
+      "Run-4": {
+        "E_cmd_wh": 182.16,
+        "vol_A_wh_per_L": 4.0,
+        "vol_A_MJ_per_m3": 14.4
+      }
+    }
+  },
+  "table_s2_pwm_aliasing_and_hold_means": {
+    "Run-1": {
+      "late_pid_mean_pct": 22.48,
+      "late_ssr1_pct": 33.33,
+      "full_hold_pid_mean_pct": 23.34,
+      "full_hold_ssr1_pct": 32.42,
+      "full_hold_pid_mean_contiguous_pct": 23.34,
+      "full_hold_ssr1_contiguous_pct": 32.44
+    },
+    "Run-2": {
+      "late_pid_mean_pct": 22.55,
+      "late_ssr1_pct": 33.27,
+      "full_hold_pid_mean_pct": 22.81,
+      "full_hold_ssr1_pct": 32.65,
+      "full_hold_pid_mean_contiguous_pct": 22.81,
+      "full_hold_ssr1_contiguous_pct": 32.64
+    },
+    "Run-3": {
+      "late_pid_mean_pct": 22.78,
+      "late_ssr1_pct": 33.33,
+      "full_hold_pid_mean_pct": 23.18,
+      "full_hold_ssr1_pct": 32.7,
+      "full_hold_pid_mean_contiguous_pct": 23.18,
+      "full_hold_ssr1_contiguous_pct": 32.72
+    },
+    "Run-4": {
+      "late_pid_mean_pct": 23.71,
+      "late_ssr1_pct": 33.33,
+      "full_hold_pid_mean_pct": 22.86,
+      "full_hold_ssr1_pct": 32.57,
+      "full_hold_pid_mean_contiguous_pct": 22.86,
+      "full_hold_ssr1_contiguous_pct": 32.56
+    }
+  },
+  "archive_chronology": [
+    {
+      "run_id": "BB-050",
+      "records": 6440,
+      "span_min": 197.91,
+      "gap_after_prev_min": null,
+      "prev_run_id": null,
+      "init_5probe_c": [
+        22.62,
+        22.56,
+        22.31,
+        21.87,
+        22.31
+      ],
+      "overall_max_ctrl_c": 44.12,
+      "end_ctrl_c": 26.81,
+      "end_state": "COOLING"
+    },
+    {
+      "run_id": "BB-025",
+      "records": 13554,
+      "span_min": 416.69,
+      "gap_after_prev_min": 46.25,
+      "prev_run_id": "BB-050",
+      "init_5probe_c": [
+        25.18,
+        24.93,
+        24.56,
+        24.0,
+        25.18
+      ],
+      "overall_max_ctrl_c": 44.25,
+      "end_ctrl_c": 22.87,
+      "end_state": "COOLING"
+    },
+    {
+      "run_id": "Run-1",
+      "records": 7842,
+      "span_min": 241.53,
+      "gap_after_prev_min": 724.99,
+      "prev_run_id": "BB-025",
+      "init_5probe_c": [
+        23.81,
+        23.37,
+        23.37,
+        23.12,
+        23.5
+      ],
+      "overall_max_ctrl_c": 43.06,
+      "end_ctrl_c": 25.0,
+      "end_state": "DONE"
+    },
+    {
+      "run_id": "Run-2",
+      "records": 8186,
+      "span_min": 251.99,
+      "gap_after_prev_min": 1612.07,
+      "prev_run_id": "Run-1",
+      "init_5probe_c": [
+        25.37,
+        25.18,
+        24.5,
+        23.62,
+        25.56
+      ],
+      "overall_max_ctrl_c": 43.06,
+      "end_ctrl_c": 25.0,
+      "end_state": "DONE"
+    },
+    {
+      "run_id": "Run-3",
+      "records": 8093,
+      "span_min": 249.37,
+      "gap_after_prev_min": 576.45,
+      "prev_run_id": "Run-2",
+      "init_5probe_c": [
+        23.43,
+        23.06,
+        23.18,
+        23.0,
+        23.62
+      ],
+      "overall_max_ctrl_c": 43.0,
+      "end_ctrl_c": 25.0,
+      "end_state": "DONE"
+    },
+    {
+      "run_id": "Run-4",
+      "records": 7828,
+      "span_min": 241.04,
+      "gap_after_prev_min": 1540.34,
+      "prev_run_id": "Run-3",
+      "init_5probe_c": [
+        22.93,
+        22.56,
+        22.68,
+        22.5,
+        23.18
+      ],
+      "overall_max_ctrl_c": 43.0,
+      "end_ctrl_c": 25.62,
+      "end_state": "COOLING"
+    }
+  ]
+}

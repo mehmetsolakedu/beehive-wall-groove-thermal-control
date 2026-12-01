@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "Embedded Wall-Groove Resistance Heating in an Unoccupied Wooden Beehive: SSR Versus Triac PI Control, Multipoint Thermal Dynamics, and Grey-Box System Identification"
+message: "If you use this software library, STM32 firmware, or five-probe telemetry dataset in your research, please cite it using the metadata below."
+type: software
+version: "1.0.2"
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/mehmetsolakedu/beehive-wall-groove-thermal-control"
+authors:
+  - given-names: "Mehmet"
+    family-names: "Solak"
+    email: "mehmetsolak@siirt.edu.tr"
+    affiliation: "Department of Biosystems Engineering, Faculty of Agriculture, Siirt University, 56100 Siirt, Türkiye"
+  - given-names: "Mustafa"
+    family-names: "Kibar"
+    affiliation: "Department of Animal Science, Faculty of Agriculture, Siirt University, 56100 Siirt, Türkiye"
+keywords:
+  - "precision apiculture"
+  - "Varroa destructor"
+  - "hyperthermia"
+  - "proportional-integral control"
+  - "solid-state relay"
+  - "triac"
+  - "grey-box system identification"
+  - "STM32F446RE"
+  - "DS18B20"
+abstract: >-
+  Open-science Python reproducibility package, SHA-256-verified five-probe
+  DS18B20 telemetry archive (six 2 h 42.0 C Varroa hyperthermia runs),
+  STM32F446RE firmware sources (on-off hysteresis and conditional-integration
+  PI across packaged SSR and discrete optocoupler-triac stages), JCGM 100:2008
+  uncertainty budgets, cascaded two-node RC grey-box system identification,
+  steady-state single-input output-controllability bounds, software-PWM timing
+  calibration, SSR versus triac electrical/thermal derating analysis, and
+  occupied 10-frame Langstroth colony thermodynamic and psychrometric scaling.
+  Supported by Siirt University Scientific Research Projects Coordination Unit
+  (Project No. 2025-SİÜZİR-029).

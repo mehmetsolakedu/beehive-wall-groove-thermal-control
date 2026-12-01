@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0.2",
+  "dataset_title": "Wooden Beehive Wall-Groove Resistance Heating Five-Probe DS18B20 Telemetry Archive",
+  "license": "CC-BY-4.0",
+  "authors": [
+    {
+      "name": "Mehmet Solak",
+      "role": "First & Corresponding Author",
+      "email": "mehmetsolak@siirt.edu.tr",
+      "affiliation": "Department of Biosystems Engineering, Faculty of Agriculture, Siirt University, 56100 Siirt, Türkiye"
+    },
+    {
+      "name": "Mustafa Kibar",
+      "role": "Co-Author",
+      "affiliation": "Department of Animal Science, Faculty of Agriculture, Siirt University, 56100 Siirt, Türkiye"
+    }
+  ],
+  "funding": "Siirt University Scientific Research Projects Coordination Unit (Project No. 2025-SİÜZİR-029)",
+  "enclosure_specification": {
+    "material": "Kiln-dried Scots pine (Pinus sylvestris L., ~12% moisture content), 25 mm nominal wall thickness",
+    "internal_cavity_mm": [
+      455,
+      385,
+      260
+    ],
+    "external_shell_mm": [
+      505,
+      435,
+      260
+    ],
+    "internal_volume_L": 45.5455,
+    "grooved_wall_area_m2": 0.4368,
+    "heater_cable": "6.0 m recessed silicone-sheathed Ni-Cr resistance cable (50 W/m, 300 W nominal at 220 V) seated in four evenly spaced ~7.5-8 mm horizontal interior wall grooves (3 full wraps + ~0.96 m partial 4th wrap)",
+    "biological_status": "Unoccupied wooden Langstroth brood chamber (frames and honeybees removed)",
+    "sensors": {
+      "sensor1": "Control — suspended at horizontal center ~150 mm below inner cover (~110 mm above floor)",
+      "sensor2": "Wall 1 — upper through-wall DS18B20 probe (unsealed ~6 mm friction-fit bore, ~10-15 mm inward projection)",
+      "sensor3": "Wall 2 — upper-mid through-wall DS18B20 probe (unsealed ~6 mm friction-fit bore, ~10-15 mm inward projection)",
+      "sensor4": "Wall 3 — lower-mid through-wall DS18B20 probe (unsealed ~6 mm friction-fit bore, ~10-15 mm inward projection)",
+      "sensor5": "Wall 4 — lower through-wall DS18B20 probe (unsealed ~6 mm friction-fit bore, ~10-15 mm inward projection)"
+    },
+    "pre_test_bus_verification": {
+      "ambient_bench_range_deg_c": [
+        23.68,
+        24.12
+      ],
+      "ambient_bench_spread_deg_c": 0.44,
+      "roms_crc8_verified": [
+        "28-82-54-73-00-00-00-30",
+        "28-32-27-6D-00-00-00-39",
+        "28-7A-45-6D-00-00-00-7F",
+        "28-49-DA-6F-00-00-00-14",
+        "28-A5-DA-6F-00-00-00-40"
+      ]
+    }
+  },
+  "column_units_and_definitions": {
+    "timestamp": "Host UNIX receipt timestamp (s since 1970-01-01T00:00:00Z)",
+    "sensor1": "Control probe C-truncated centidegree DS18B20 temperature (deg C; bijectively restorable to 12-bit 0.0625 deg C steps)",
+    "sensor2": "Wall 1 probe C-truncated centidegree DS18B20 temperature (deg C; bijectively restorable to 12-bit 0.0625 deg C steps)",
+    "sensor3": "Wall 2 probe C-truncated centidegree DS18B20 temperature (deg C; bijectively restorable to 12-bit 0.0625 deg C steps)",
+    "sensor4": "Wall 3 probe C-truncated centidegree DS18B20 temperature (deg C; bijectively restorable to 12-bit 0.0625 deg C steps)",
+    "sensor5": "Wall 4 probe C-truncated centidegree DS18B20 temperature (deg C; bijectively restorable to 12-bit 0.0625 deg C steps)",
+    "ssr": "Sampled binary GPIO PA1 switch snapshot at UART transmission (0 or 1)",
+    "state": "Firmware finite-state machine label (HEATING, HOLDING, COOLING, DONE)",
+    "pid_output": "Requested continuous time-proportional PI duty cycle (% in [0, 100]; PI runs only)",
+    "hold_elapsed_s": "On-chip MCU holding elapsed counter (s)"
+  },
+  "telemetry_runs": [
+    {
+      "run_id": "BB-050",
+      "path": "data/raw_telemetry/BB-050_20260330_120235.csv",
+      "sha256": "bb459fc2658426f770187de3e6c5b1255c75c10d921e9213d6b85d54deb01921",
+      "records": 6440,
+      "columns": [
+        "timestamp",
+        "sensor1",
+        "sensor2",
+        "sensor3",
+        "sensor4",
+        "sensor5",
+        "ssr",
+        "state",
+        "hold_elapsed_s"
+      ],
+      "control_law": "On-off hysteresis (+-0.50 C)",
+      "switch_stage": "SSR",
+      "firmware_source": "firmware/archived/deney04_5xds18b20_ssr_hyst050.c"
+    },
+    {
+      "run_id": "BB-025",
+      "path": "data/raw_telemetry/BB-025_20260330_160645.csv",
+      "sha256": "ca4b8c7bd9cdfe8014a9b9e6f0b62a150af2613926f25a9c93f366a9154a4d64",
+      "records": 13554,
+      "columns": [
+        "timestamp",
+        "sensor1",
+        "sensor2",
+        "sensor3",
+        "sensor4",
+        "sensor5",
+        "ssr",
+        "state",
+        "hold_elapsed_s"
+      ],
+      "control_law": "On-off hysteresis (+-0.25 C)",
+      "switch_stage": "SSR",
+      "firmware_source": "firmware/archived/deney05_5xds18b20_ssr_hyst025.c"
+    },
+    {
+      "run_id": "Run-1",
+      "path": "data/raw_telemetry/Run-1_SSR_20260331_110825.csv",
+      "sha256": "f388cdca6d3ac0eaa0eedc2c9506e274f7a0b573abae9a1c883dabf27e37fc66",
+      "records": 7842,
+      "columns": [
+        "timestamp",
+        "sensor1",
+        "sensor2",
+        "sensor3",
+        "sensor4",
+        "sensor5",
+        "ssr",
+        "state",
+        "pid_output",
+        "hold_elapsed_s"
+      ],
+      "control_law": "Conditional-integration PI (42.0 C)",
+      "switch_stage": "SSR",
+      "firmware_source": "firmware/archived/deney06v5_5xds18b20_ssr_pid_final_25c.c"
+    },
+    {
+      "run_id": "Run-2",
+      "path": "data/raw_telemetry/Run-2_Triac_20260401_180201.csv",
+      "sha256": "9ece403ad32bca4d799352e6cbd14c7e584a4ca4762c7750fa893953c1344710",
+      "records": 8186,
+      "columns": [
+        "timestamp",
+        "sensor1",
+        "sensor2",
+        "sensor3",
+        "sensor4",
+        "sensor5",
+        "ssr",
+        "state",
+        "pid_output",
+        "hold_elapsed_s"
+      ],
+      "control_law": "Conditional-integration PI (42.0 C)",
+      "switch_stage": "Triac",
+      "firmware_source": "firmware/archived/deney08_5xds18b20_triyak_pid_final_25c.c"
+    },
+    {
+      "run_id": "Run-3",
+      "path": "data/raw_telemetry/Run-3_Triac_20260402_075028.csv",
+      "sha256": "b265efddf5980312358bb1b6960b03cf086bb8135e5de2038c04d14a9733fc99",
+      "records": 8093,
+      "columns": [
+        "timestamp",
+        "sensor1",
+        "sensor2",
+        "sensor3",
+        "sensor4",
+        "sensor5",
+        "ssr",
+        "state",
+        "pid_output",
+        "hold_elapsed_s"
+      ],
+      "control_law": "Conditional-integration PI (42.0 C)",
+      "switch_stage": "Triac",
+      "firmware_source": "firmware/archived/deney08_5xds18b20_triyak_pid_final_25c.c"
+    },
+    {
+      "run_id": "Run-4",
+      "path": "data/raw_telemetry/Run-4_SSR_20260403_134010.csv",
+      "sha256": "c719a3631d7404a24caf85057950e1d055b6535badb419d9db405d217a9df073",
+      "records": 7828,
+      "columns": [
+        "timestamp",
+        "sensor1",
+        "sensor2",
+        "sensor3",
+        "sensor4",
+        "sensor5",
+        "ssr",
+        "state",
+        "pid_output",
+        "hold_elapsed_s"
+      ],
+      "control_law": "Conditional-integration PI (42.0 C)",
+      "switch_stage": "SSR",
+      "firmware_source": "firmware/archived/deney06v5_5xds18b20_ssr_pid_final_25c.c"
+    }
+  ]
+}
